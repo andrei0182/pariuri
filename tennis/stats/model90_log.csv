@@ -669,7 +669,24 @@ date,tournament,tour,player1,player2,market,recommended_player,opponent,probabil
 2026-11-27,,itf-f,Victoria Gomez Ohayon,Anna Petkovic,castiga meciul,Anna Petkovic,Victoria Gomez Ohayon,0.838,0.815,1.05,over,8.5,,3389413.0,won,2:0,2026-11-28,6-4 6-3,12,won
 2026-11-27,,utr-f,Katy Dunne,Kaylah Mcphee,castiga meciul,Kaylah Mcphee,Katy Dunne,0.831,0.815,1.32,over,8.5,,3389301.0,won,2:0,2026-11-29,6-0 6-0,12,won
 2026-11-27,,itf-m,Rafael Giotis,Vuk Radjenovic,castiga meciul,Vuk Radjenovic,Rafael Giotis,0.83,0.815,1.25,over,8.5,,3389349.0,won,2:1,2026-11-28,6-3 5-7 7-5,18,won
-2026-11-28,,utr-f,Denise Hrdinkova,Francesca Franchi,castiga meciul,Denise Hrdinkova,Francesca Franchi,0.844,0.81,1.0,over,8.5,,3389865.0,pending,,,,,
-2026-11-28,,utr-f,Marley Lambert,Brandy Walker,castiga meciul,Brandy Walker,Marley Lambert,0.83,0.81,1.02,over,8.5,,3389669.0,pending,,,,,
-2026-11-29,,utr-m,Felix Romeo,Lautaro A.Corthey,castiga meciul,Felix Romeo,Lautaro A.Corthey,0.83,0.82,1.07,over,8.5,,3389927.0,pending,,,,,
-2026-11-29,,utr-f,Nina Kruijer,Esther Lopez Alcaraz,castiga meciul,Nina Kruijer,Esther Lopez Alcaraz,0.825,0.82,1.19,over,8.5,,3390447.0,pending,,,,,
+2026-11-28,,utr-f,Denise Hrdinkova,Francesca Franchi,castiga meciul,Denise Hrdinkova,Francesca Franchi,0.844,0.81,1.0,over,8.5,,3389865.0,lost,2:0,2026-11-30,2-6 4-6,6,lost
+2026-11-28,,utr-f,Marley Lambert,Brandy Walker,castiga meciul,Brandy Walker,Marley Lambert,0.83,0.81,1.02,over,8.5,,3389669.0,lost,2:0,2026-11-30,2-6 3-6,5,lost
+2026-11-29,,utr-m,Felix Romeo,Lautaro A.Corthey,castiga meciul,Felix Romeo,Lautaro A.Corthey,0.83,0.82,1.07,over,8.5,,3389927.0,won,2:0,2026-11-30,6-0 6-0,12,won
+2026-11-29,,utr-f,Nina Kruijer,Esther Lopez Alcaraz,castiga meciul,Nina Kruijer,Esther Lopez Alcaraz,0.825,0.82,1.19,over,8.5,,3390447.0,lost,2:1,2026-11-30,6-0 6-7 0-6,12,won
+2026-11-30,,utr-f,Veronica Miroshnichenko,Kristina Nordikyan,castiga meciul,Veronica Miroshnichenko,Kristina Nordikyan,0.953,0.805,1.0,over,8.5,,3392081.0,pending,,,,,
+2026-11-30,,utr-m,Luca Connaughton,Scott Jones,castiga meciul,Scott Jones,Luca Connaughton,0.925,0.805,1.0,over,8.5,,3391317.0,pending,,,,,
+2026-11-30,,utr-m,Felix Seres,Julio Cesar Porras,castiga meciul,Julio Cesar Porras,Felix Seres,0.911,0.805,1.003,over,8.5,,3391297.0,pending,,,,,
+2026-11-30,,utr-f,Simona Wirglerova,Ewa Czapulak,castiga meciul,Simona Wirglerova,Ewa Czapulak,0.891,0.805,1.0,over,8.5,,3390455.0,pending,,,,,
+2026-11-30,,utr-f,Joanna Kennedy,Azuna Ichioka,castiga meciul,Joanna Kennedy,Azuna Ichioka,0.884,0.805,1.42,over,8.5,,3391891.0,pending,,,,,
+2026-11-30,,utr-m,Kornel Halmos,Cas de Ruiter,castiga meciul,Cas de Ruiter,Kornel Halmos,0.88,0.805,2.35,over,8.5,,3392025.0,pending,,,,,
+2026-11-30,,itf-f,Maria Rentoumi,Patricia Georgiana Goina,castiga meciul,Patricia Georgiana Goina,Maria Rentoumi,0.88,0.805,1.03,over,8.5,,3391895.0,pending,,,,,
+2026-11-30,,challenger,Adhithya Ganesan,Nicolas Hollender,castiga meciul,Adhithya Ganesan,Nicolas Hollender,0.875,0.805,1.06,over,8.5,,3392107.0,pending,,,,,
+2026-11-30,,challenger,Axel Nefve,Matias Olivero,castiga meciul,Axel Nefve,Matias Olivero,0.875,0.805,1.02,over,8.5,,3392101.0,pending,,,,,
+2026-11-30,,utr-f,Veronica Miroshnichenko,Kristina Nordikyan,adversarul sub 6.5 game-uri,Veronica Miroshnichenko,Kristina Nordikyan,0.871,0.83,1.0,opp_under,6.5,,3392081.0,pending,,,,,
+2026-11-30,,utr-f,Lucia Hradecka,Vanda Vargova,castiga meciul,Vanda Vargova,Lucia Hradecka,0.86,0.805,1.004,over,8.5,,3390457.0,pending,,,,,
+2026-11-30,,challenger,Mathys Braun,Jack Loge,castiga meciul,Jack Loge,Mathys Braun,0.856,0.805,1.01,over,8.5,,3390363.0,pending,,,,,
+2026-11-30,,itf-f,Gina Marie Dittmann,Marta Lombardini,castiga meciul,Marta Lombardini,Gina Marie Dittmann,0.845,0.805,1.11,over,8.5,,3391899.0,pending,,,,,
+2026-11-30,,utr-f,Amy Stevens,Zali Ilitch,castiga meciul,Amy Stevens,Zali Ilitch,0.84,0.805,1.0,over,8.5,,3392009.0,pending,,,,,
+2026-11-30,,challenger,Alessio Vasquez Gehrke,Boris Arias,castiga meciul,Alessio Vasquez Gehrke,Boris Arias,0.827,0.805,1.09,over,8.5,,3391571.0,pending,,,,,
+2026-11-30,,utr-m,Luciano Doria,Nicolas Jara-Lozano,castiga meciul,Nicolas Jara-Lozano,Luciano Doria,0.813,0.805,1.33,over,8.5,,3391303.0,pending,,,,,
+2026-11-30,,utr-m,Alexander Kotarski,Tyler Stice,castiga meciul,Tyler Stice,Alexander Kotarski,0.807,0.805,1.1,over,8.5,,3390721.0,pending,,,,,

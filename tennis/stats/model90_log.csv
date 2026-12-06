@@ -688,7 +688,7 @@ date,tournament,tour,player1,player2,market,recommended_player,opponent,probabil
 2026-11-30,,itf-f,Gina Marie Dittmann,Marta Lombardini,castiga meciul,Marta Lombardini,Gina Marie Dittmann,0.845,0.805,1.11,over,8.5,,3391899.0,lost,2:1,2026-12-01,1-6 6-4 1-6,8,lost
 2026-11-30,,utr-f,Amy Stevens,Zali Ilitch,castiga meciul,Amy Stevens,Zali Ilitch,0.84,0.805,1.0,over,8.5,,3392009.0,won,2:0,2026-12-02,6-1 6-3,12,won
 2026-11-30,,challenger,Alessio Vasquez Gehrke,Boris Arias,castiga meciul,Alessio Vasquez Gehrke,Boris Arias,0.827,0.805,1.09,over,8.5,,3391571.0,won,1:0,2026-12-01,,,
-2026-11-30,,utr-m,Luciano Doria,Nicolas Jara-Lozano,castiga meciul,Nicolas Jara-Lozano,Luciano Doria,0.813,0.805,1.33,over,8.5,,3391303.0,pending,,,,,
+2026-11-30,,utr-m,Luciano Doria,Nicolas Jara-Lozano,castiga meciul,Nicolas Jara-Lozano,Luciano Doria,0.813,0.805,1.33,over,8.5,,3391303.0,void,,2026-12-06,,,void
 2026-11-30,,utr-m,Alexander Kotarski,Tyler Stice,castiga meciul,Tyler Stice,Alexander Kotarski,0.807,0.805,1.1,over,8.5,,3390721.0,won,2:1,2026-12-01,6-4 3-6 7-6,16,won
 2026-12-01,,itf-m,Ignacio Parisca,Gian Luca Tanner,castiga meciul,Ignacio Parisca,Gian Luca Tanner,0.972,0.815,1.06,over,8.5,,3392981.0,won,2:0,2026-12-03,7-5 6-2,13,won
 2026-12-01,,itf-f,Anastasiia Firman,Gabriela Agra Amorim,castiga meciul,Anastasiia Firman,Gabriela Agra Amorim,0.954,0.815,1.005,over,8.5,,3393137.0,lost,2:1,2026-12-02,4-6 6-3 6-7,16,won
@@ -799,10 +799,10 @@ date,tournament,tour,player1,player2,market,recommended_player,opponent,probabil
 2026-12-03,,itf-f,Nellie Taraba Wallberg,Vasilisa Taranova,castiga meciul,Nellie Taraba Wallberg,Vasilisa Taranova,0.84,0.825,1.02,over,8.5,,3394687.0,won,2:1,2026-12-04,6-3 5-7 6-2,17,won
 2026-12-03,,itf-f,Luciana Moyano,Mariya Zharkikh,castiga meciul,Luciana Moyano,Mariya Zharkikh,0.836,0.825,1.003,over,8.5,,3394167.0,won,2:0,2026-12-04,6-2 6-3,12,won
 2026-12-03,,itf-f,Tina Nadine Smith,Martha Matoula,castiga meciul,Martha Matoula,Tina Nadine Smith,0.826,0.825,1.24,over,8.5,,3394747.0,won,2:0,2026-12-04,6-3 6-3,12,won
-2026-12-04,,utr-m,James Girdler,Scott Jones,castiga meciul,Scott Jones,James Girdler,0.934,0.8,1.0,over,8.5,,3395227.0,won,2:0,2026-12-05,,,
+2026-12-04,,utr-m,James Girdler,Scott Jones,castiga meciul,Scott Jones,James Girdler,0.934,0.8,1.0,over,8.5,,3395227.0,won,2:0,2026-12-05,6-2 6-3,12,won
 2026-12-04,,itf-f,Alisa Terentyeva,Yuliya Perapekhina,castiga meciul,Yuliya Perapekhina,Alisa Terentyeva,0.898,0.8,1.04,over,8.5,,3395415.0,won,2:1,2026-12-05,6-2 5-7 6-3,17,won
-2026-12-04,,utr-f,Katarzyna Wysoczanska,Emily Welker,castiga meciul,Emily Welker,Katarzyna Wysoczanska,0.86,0.8,1.0,over,8.5,,3395431.0,pending,,,,,
-2026-12-04,,utr-f,Julia Terziyska,Lea Belanska,castiga meciul,Julia Terziyska,Lea Belanska,0.857,0.8,1.0,over,8.5,,3395557.0,pending,,,,,
+2026-12-04,,utr-f,Katarzyna Wysoczanska,Emily Welker,castiga meciul,Emily Welker,Katarzyna Wysoczanska,0.86,0.8,1.0,over,8.5,,3395431.0,won,2:0,2026-12-06,7-5 7-6,14,won
+2026-12-04,,utr-f,Julia Terziyska,Lea Belanska,castiga meciul,Julia Terziyska,Lea Belanska,0.857,0.8,1.0,over,8.5,,3395557.0,won,2:0,2026-12-06,6-0 6-4,12,won
 2026-12-04,,itf-m,Georgios Dimitriou,Odysseas Geladaris,castiga meciul,Odysseas Geladaris,Georgios Dimitriou,0.848,0.8,1.03,over,8.5,,3394371.0,won,2:1,2026-12-05,5-7 6-2 10-3,21,won
 2026-12-04,,itf-m,Aristarkh Safonov,Aleksandr Ret,castiga meciul,Aristarkh Safonov,Aleksandr Ret,0.846,0.8,1.17,over,8.5,,3395401.0,won,2:0,2026-12-05,6-2 6-1,12,won
 2026-12-04,,itf-f,Victoria Allen,Martha Matoula,castiga meciul,Martha Matoula,Victoria Allen,0.839,0.8,1.16,over,8.5,,3395337.0,won,2:0,2026-12-05,6-2 6-1,12,won
@@ -812,9 +812,11 @@ date,tournament,tour,player1,player2,market,recommended_player,opponent,probabil
 2026-12-04,,itf-f,Aleksandra Iankovskaia,Matilde Novais,castiga meciul,Matilde Novais,Aleksandra Iankovskaia,0.811,0.8,2.0,over,8.5,,3395407.0,lost,2:0,2026-12-05,1-6 1-6,2,lost
 2026-12-04,,itf-m,Sebastian Gima,Matteo Sabbatini,castiga meciul,Sebastian Gima,Matteo Sabbatini,0.808,0.8,1.08,over,8.5,,3395571.0,won,2:0,2026-12-05,6-3 6-3,12,won
 2026-12-04,,itf-m,Kacper Knitter,Alejandro Garcia Carbajal,castiga meciul,Alejandro Garcia Carbajal,Kacper Knitter,0.802,0.8,1.14,over,8.5,,3395569.0,won,2:0,2026-12-05,6-4 6-4,12,won
-2026-12-05,,itf-f,Chelsea Fontenel,Aleksandra Iankovskaia,castiga meciul,Chelsea Fontenel,Aleksandra Iankovskaia,0.922,0.8,1.003,over,8.5,,3395965.0,pending,,,,,
-2026-12-05,,utr-m,Peter Sallay,Rafael KIS Balazs,castiga meciul,Peter Sallay,Rafael KIS Balazs,0.878,0.8,1.01,over,8.5,,3396047.0,pending,,,,,
-2026-12-05,,itf-f,Priska Madelyn Nugroho,Sonal Patil,castiga meciul,Priska Madelyn Nugroho,Sonal Patil,0.84,0.8,1.0,over,8.5,,3395889.0,pending,,,,,
-2026-12-05,,utr-f,Arina Gabriela Vasilescu,Emily Welker,castiga meciul,Emily Welker,Arina Gabriela Vasilescu,0.836,0.8,1.0,over,8.5,,3395997.0,pending,,,,,
+2026-12-05,,itf-f,Chelsea Fontenel,Aleksandra Iankovskaia,castiga meciul,Chelsea Fontenel,Aleksandra Iankovskaia,0.922,0.8,1.003,over,8.5,,3395965.0,won,2:0,2026-12-06,6-3 7-5,13,won
+2026-12-05,,utr-m,Peter Sallay,Rafael KIS Balazs,castiga meciul,Peter Sallay,Rafael KIS Balazs,0.878,0.8,1.01,over,8.5,,3396047.0,won,2:1,2026-12-06,,,
+2026-12-05,,itf-f,Priska Madelyn Nugroho,Sonal Patil,castiga meciul,Priska Madelyn Nugroho,Sonal Patil,0.84,0.8,1.0,over,8.5,,3395889.0,won,2:0,2026-12-06,6-0 6-0,12,won
+2026-12-05,,utr-f,Arina Gabriela Vasilescu,Emily Welker,castiga meciul,Emily Welker,Arina Gabriela Vasilescu,0.836,0.8,1.0,over,8.5,,3395997.0,won,2:1,2026-12-06,,,
 2026-12-05,,utr-m,Luka Vuglar,Luca Connaughton,castiga meciul,Luca Connaughton,Luka Vuglar,0.824,0.8,1.32,over,8.5,,3395877.0,pending,,,,,
-2026-12-05,,itf-f,Connie Ma,Stephanie Judith Visscher,castiga meciul,Connie Ma,Stephanie Judith Visscher,0.824,0.8,1.02,over,8.5,,3395905.0,pending,,,,,
+2026-12-05,,itf-f,Connie Ma,Stephanie Judith Visscher,castiga meciul,Connie Ma,Stephanie Judith Visscher,0.824,0.8,1.02,over,8.5,,3395905.0,won,2:1,2026-12-06,6-0 4-6 6-3,16,won
+2026-12-06,,utr-m,Cyrus Mahjoob,Samuel Alejandro Linde Palacios,castiga meciul,Cyrus Mahjoob,Samuel Alejandro Linde Palacios,0.902,0.815,1.17,over,8.5,,3396710.0,pending,,,,,
+2026-12-06,,itf-f,Elina Nepliy,Martha Matoula,castiga meciul,Martha Matoula,Elina Nepliy,0.843,0.815,1.1,over,8.5,,3396362.0,pending,,,,,

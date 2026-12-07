@@ -813,10 +813,29 @@ date,tournament,tour,player1,player2,market,recommended_player,opponent,probabil
 2026-12-04,,itf-m,Sebastian Gima,Matteo Sabbatini,castiga meciul,Sebastian Gima,Matteo Sabbatini,0.808,0.8,1.08,over,8.5,,3395571.0,won,2:0,2026-12-05,6-3 6-3,12,won
 2026-12-04,,itf-m,Kacper Knitter,Alejandro Garcia Carbajal,castiga meciul,Alejandro Garcia Carbajal,Kacper Knitter,0.802,0.8,1.14,over,8.5,,3395569.0,won,2:0,2026-12-05,6-4 6-4,12,won
 2026-12-05,,itf-f,Chelsea Fontenel,Aleksandra Iankovskaia,castiga meciul,Chelsea Fontenel,Aleksandra Iankovskaia,0.922,0.8,1.003,over,8.5,,3395965.0,won,2:0,2026-12-06,6-3 7-5,13,won
-2026-12-05,,utr-m,Peter Sallay,Rafael KIS Balazs,castiga meciul,Peter Sallay,Rafael KIS Balazs,0.878,0.8,1.01,over,8.5,,3396047.0,won,2:1,2026-12-06,,,
+2026-12-05,,utr-m,Peter Sallay,Rafael KIS Balazs,castiga meciul,Peter Sallay,Rafael KIS Balazs,0.878,0.8,1.01,over,8.5,,3396047.0,won,2:1,2026-12-06,4-6 6-3 6-7,16,won
 2026-12-05,,itf-f,Priska Madelyn Nugroho,Sonal Patil,castiga meciul,Priska Madelyn Nugroho,Sonal Patil,0.84,0.8,1.0,over,8.5,,3395889.0,won,2:0,2026-12-06,6-0 6-0,12,won
-2026-12-05,,utr-f,Arina Gabriela Vasilescu,Emily Welker,castiga meciul,Emily Welker,Arina Gabriela Vasilescu,0.836,0.8,1.0,over,8.5,,3395997.0,won,2:1,2026-12-06,,,
-2026-12-05,,utr-m,Luka Vuglar,Luca Connaughton,castiga meciul,Luca Connaughton,Luka Vuglar,0.824,0.8,1.32,over,8.5,,3395877.0,pending,,,,,
+2026-12-05,,utr-f,Arina Gabriela Vasilescu,Emily Welker,castiga meciul,Emily Welker,Arina Gabriela Vasilescu,0.836,0.8,1.0,over,8.5,,3395997.0,won,2:1,2026-12-06,1-6 3-6,4,lost
+2026-12-05,,utr-m,Luka Vuglar,Luca Connaughton,castiga meciul,Luca Connaughton,Luka Vuglar,0.824,0.8,1.32,over,8.5,,3395877.0,won,2:0,2026-12-07,6-2 6-2,12,won
 2026-12-05,,itf-f,Connie Ma,Stephanie Judith Visscher,castiga meciul,Connie Ma,Stephanie Judith Visscher,0.824,0.8,1.02,over,8.5,,3395905.0,won,2:1,2026-12-06,6-0 4-6 6-3,16,won
-2026-12-06,,utr-m,Cyrus Mahjoob,Samuel Alejandro Linde Palacios,castiga meciul,Cyrus Mahjoob,Samuel Alejandro Linde Palacios,0.902,0.815,1.17,over,8.5,,3396710.0,pending,,,,,
-2026-12-06,,itf-f,Elina Nepliy,Martha Matoula,castiga meciul,Martha Matoula,Elina Nepliy,0.843,0.815,1.1,over,8.5,,3396362.0,pending,,,,,
+2026-12-06,,utr-m,Cyrus Mahjoob,Samuel Alejandro Linde Palacios,castiga meciul,Cyrus Mahjoob,Samuel Alejandro Linde Palacios,0.902,0.815,1.17,over,8.5,,3396710.0,won,2:0,2026-12-07,6-2 6-3,12,won
+2026-12-06,,itf-f,Elina Nepliy,Martha Matoula,castiga meciul,Martha Matoula,Elina Nepliy,0.843,0.815,1.1,over,8.5,,3396362.0,won,1:0,2026-12-07,6-2 4-2,10,void
+2026-12-07,,challenger,Preston Brown,Guillermo Tunas,castiga meciul,Preston Brown,Guillermo Tunas,0.954,0.795,1.07,over,8.5,,3398262.0,pending,,,,,
+2026-12-07,,utr-f,Malkia Ngounoue,Ela Plosnik,castiga meciul,Malkia Ngounoue,Ela Plosnik,0.938,0.795,1.0,over,8.5,,3396914.0,pending,,,,,
+2026-12-07,,utr-f,Veronica Miroshnichenko,Anna Linn Moll,castiga meciul,Veronica Miroshnichenko,Anna Linn Moll,0.923,0.795,1.0,over,8.5,,3396928.0,pending,,,,,
+2026-12-07,,utr-f,Lauren Nolan,Maria Sholokhova,castiga meciul,Maria Sholokhova,Lauren Nolan,0.905,0.795,1.002,over,8.5,,3398016.0,pending,,,,,
+2026-12-07,,challenger,Bruno Malacarne,Federico Aguilar Cardozo,castiga meciul,Federico Aguilar Cardozo,Bruno Malacarne,0.894,0.795,1.008,over,8.5,,3396798.0,pending,,,,,
+2026-12-07,,utr-f,Veronica Miroshnichenko,Anna Linn Moll,adversarul sub 6.5 game-uri,Veronica Miroshnichenko,Anna Linn Moll,0.888,0.835,1.0,opp_under,6.5,,3396928.0,pending,,,,,
+2026-12-07,,challenger,Joao Goncalves Ceolin,Eric Martins,castiga meciul,Joao Goncalves Ceolin,Eric Martins,0.854,0.795,1.004,over,8.5,,3398036.0,pending,,,,,
+2026-12-07,,utr-f,Elza Tomase,Mariia Hlahola,castiga meciul,Elza Tomase,Mariia Hlahola,0.846,0.795,1.12,over,8.5,,3396912.0,pending,,,,,
+2026-12-07,,challenger,Janos Fekete,Michal Krajci,castiga meciul,Michal Krajci,Janos Fekete,0.841,0.795,1.13,over,8.5,,3397862.0,pending,,,,,
+2026-12-07,,challenger,Matteo Covato,Andrey Chepelev,castiga meciul,Andrey Chepelev,Matteo Covato,0.841,0.795,1.17,over,8.5,,3396836.0,pending,,,,,
+2026-12-07,,utr-f,Georgia Cranford,Letizia Corsini,castiga meciul,Letizia Corsini,Georgia Cranford,0.835,0.795,1.0,over,8.5,,3396930.0,pending,,,,,
+2026-12-07,,itf-f,Kaja Najzer,Anna Pushkareva,castiga meciul,Anna Pushkareva,Kaja Najzer,0.83,0.795,1.01,over,8.5,,3397966.0,pending,,,,,
+2026-12-07,,utr-m,Cian McDonnell,Petr Michnev,castiga meciul,Petr Michnev,Cian McDonnell,0.827,0.795,1.0,over,8.5,,3396602.0,pending,,,,,
+2026-12-07,,utr-f,Alessia Cau,Natalie Outcalt,castiga meciul,Alessia Cau,Natalie Outcalt,0.821,0.795,1.2,over,8.5,,3396638.0,pending,,,,,
+2026-12-07,,utr-m,Carson Lee,Alexander Guajardo,castiga meciul,Carson Lee,Alexander Guajardo,0.817,0.795,1.29,over,8.5,,3396922.0,pending,,,,,
+2026-12-07,,challenger,Joao Victor Couto Loureiro,Enzo Camargo Lima,castiga meciul,Joao Victor Couto Loureiro,Enzo Camargo Lima,0.81,0.795,1.1,over,8.5,,3398268.0,pending,,,,,
+2026-12-07,,utr-m,Adam Chodur,George Hakopian,castiga meciul,Adam Chodur,George Hakopian,0.805,0.795,1.31,over,8.5,,3396924.0,pending,,,,,
+2026-12-07,,utr-f,Aurora Urso,Polina Leykina,castiga meciul,Polina Leykina,Aurora Urso,0.8,0.795,1.14,over,8.5,,3396916.0,pending,,,,,
+2026-12-07,,utr-m,Stepan Mruzek,Jiri Jindacek,castiga meciul,Stepan Mruzek,Jiri Jindacek,0.798,0.795,1.004,over,8.5,,3396608.0,pending,,,,,

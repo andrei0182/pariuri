@@ -226,3 +226,5 @@ date,league,home_team,away_team,odds_over,kickoff_local,result,total_goals,check
 2026-12-02,INDONESIA: I.LEAGUE CUP,PSIM Yogyakarta,Persikad Depok,,10:30,over,4,2026-12-03,
 2026-12-05,AFRICA: CAF CHAMPIONS LEAGUE,Orlando Pirates,Berkane,2.5,15:00,under,0,2026-12-06,odds>2.0
 2026-12-06,AFRICA: CAF CHAMPIONS LEAGUE,Colombe,Simba,2.55,18:00,under,0,2026-12-07,odds>2.0
+2026-12-08,ASIA: AFC CHAMPIONS LEAGUE,Al Gharafa,Al Nassr,1.25,18:00,pending,,,odds<1.4
+2026-12-08,EUROPE: PREMIER LEAGUE INTERNATIONAL CUP,Fulham U21,Brondby U21,1.25,21:00,pending,,,odds<1.4

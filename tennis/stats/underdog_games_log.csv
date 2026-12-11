@@ -2019,9 +2019,9 @@ date,tournament,player1,player2,recommended_player,opponent,dog_odds,level,games
 2026-12-05,,Diana Marcinkevica,Alexia-Shara Iancu,Alexia-Shara Iancu,Diana Marcinkevica,20.0,ITF,2.5,1.42,0.741,0.704,0.053,23,0.826,False,3395987.0,lost,2:0,2026-12-07,0-6 2-6,2,lost
 2026-12-05,,Diana Marcinkevica,Alexia-Shara Iancu,Alexia-Shara Iancu,Diana Marcinkevica,20.0,ITF,3.5,1.87,0.602,0.535,0.126,23,0.826,False,3395987.0,lost,2:0,2026-12-07,0-6 2-6,2,lost
 2026-12-05,,Diana Marcinkevica,Alexia-Shara Iancu,Alexia-Shara Iancu,Diana Marcinkevica,20.0,ITF,4.5,2.55,0.466,0.392,0.189,23,0.826,False,3395987.0,lost,2:0,2026-12-07,0-6 2-6,2,lost
-2026-12-05,,Radka Zelnickova,Julia Terziyska,Radka Zelnickova,Julia Terziyska,16.0,ITF,3.5,1.58,0.602,0.633,-0.048,30,0.933,False,3395989.0,pending,,,,,
-2026-12-05,,Radka Zelnickova,Julia Terziyska,Radka Zelnickova,Julia Terziyska,16.0,ITF,4.5,2.05,0.466,0.488,-0.044,30,0.933,False,3395989.0,pending,,,,,
-2026-12-05,,Radka Zelnickova,Julia Terziyska,Radka Zelnickova,Julia Terziyska,16.0,ITF,5.5,2.72,0.351,0.368,-0.047,30,0.933,False,3395989.0,pending,,,,,
+2026-12-05,,Radka Zelnickova,Julia Terziyska,Radka Zelnickova,Julia Terziyska,16.0,ITF,3.5,1.58,0.602,0.633,-0.048,30,0.933,False,3395989.0,void,,2026-12-11,,,void
+2026-12-05,,Radka Zelnickova,Julia Terziyska,Radka Zelnickova,Julia Terziyska,16.0,ITF,4.5,2.05,0.466,0.488,-0.044,30,0.933,False,3395989.0,void,,2026-12-11,,,void
+2026-12-05,,Radka Zelnickova,Julia Terziyska,Radka Zelnickova,Julia Terziyska,16.0,ITF,5.5,2.72,0.351,0.368,-0.047,30,0.933,False,3395989.0,void,,2026-12-11,,,void
 2026-12-05,,Oliwia Szymczuch,Julia Kolodziejska,Julia Kolodziejska,Oliwia Szymczuch,5.0,ITF,5.5,1.55,0.535,0.645,-0.171,15,0.867,False,3395995.0,lost,2:0,2026-12-06,0-6 1-6,1,lost
 2026-12-06,,Thilo Behrmann,Ali Yazdani,Ali Yazdani,Thilo Behrmann,7.0,ITF,5.5,1.66,0.351,0.602,-0.417,24,0.875,False,3396338.0,lost,2:0,2026-12-07,2-6 2-6,4,lost
 2026-12-06,,Diana Marcinkevica,Ingrid Vojcinakova,Ingrid Vojcinakova,Diana Marcinkevica,7.5,ITF,4.5,1.52,0.467,0.658,-0.29,22,0.818,False,3396620.0,lost,2:1,2026-12-07,7-5 2-6 5-7,14,won
@@ -2098,48 +2098,53 @@ date,tournament,player1,player2,recommended_player,opponent,dog_odds,level,games
 2026-12-09,,Leticia Garcia Vidal,Jennifer Rosa Dourado,Jennifer Rosa Dourado,Leticia Garcia Vidal,5.7,ITF,5.5,1.62,0.535,0.617,-0.133,18,0.667,False,3399124.0,lost,2:1,2026-12-10,6-4 3-6 0-6,9,won
 2026-12-09,,Aditya Vishal Balsekar,Siddharth Arya,Siddharth Arya,Aditya Vishal Balsekar,9.0,ITF,4.5,1.56,0.467,0.641,-0.271,1,1.0,False,3399696.0,lost,2:1,2026-12-10,6-4 6-7 2-6,14,won
 2026-12-09,,Aditya Vishal Balsekar,Siddharth Arya,Siddharth Arya,Aditya Vishal Balsekar,9.0,ITF,5.5,1.95,0.351,0.513,-0.315,1,1.0,False,3399696.0,lost,2:1,2026-12-10,6-4 6-7 2-6,14,won
-2026-12-09,,Baltazar Wiger Nordas,Srikar Doni,Srikar Doni,Baltazar Wiger Nordas,19.0,ITF,3.5,1.58,0.604,0.633,-0.046,5,0.8,False,3399778.0,pending,,,,,
-2026-12-09,,Baltazar Wiger Nordas,Srikar Doni,Srikar Doni,Baltazar Wiger Nordas,19.0,ITF,4.5,2.05,0.467,0.488,-0.043,5,0.8,False,3399778.0,pending,,,,,
-2026-12-09,,Baltazar Wiger Nordas,Srikar Doni,Srikar Doni,Baltazar Wiger Nordas,19.0,ITF,5.5,2.75,0.351,0.364,-0.034,5,0.8,False,3399778.0,pending,,,,,
-2026-12-09,,Petr Michnev,Lautaro A.Corthey,Lautaro A.Corthey,Petr Michnev,20.0,ITF,2.5,1.37,0.742,0.73,0.017,27,0.556,False,3399772.0,pending,,,,,
-2026-12-09,,Petr Michnev,Lautaro A.Corthey,Lautaro A.Corthey,Petr Michnev,20.0,ITF,3.5,1.83,0.604,0.546,0.104,27,0.556,False,3399772.0,pending,,,,,
-2026-12-09,,Petr Michnev,Lautaro A.Corthey,Lautaro A.Corthey,Petr Michnev,20.0,ITF,4.5,2.42,0.467,0.413,0.13,27,0.556,False,3399772.0,pending,,,,,
+2026-12-09,,Baltazar Wiger Nordas,Srikar Doni,Srikar Doni,Baltazar Wiger Nordas,19.0,ITF,3.5,1.58,0.604,0.633,-0.046,5,0.8,False,3399778.0,lost,2:0,2026-12-11,6-7 4-6,10,won
+2026-12-09,,Baltazar Wiger Nordas,Srikar Doni,Srikar Doni,Baltazar Wiger Nordas,19.0,ITF,4.5,2.05,0.467,0.488,-0.043,5,0.8,False,3399778.0,lost,2:0,2026-12-11,6-7 4-6,10,won
+2026-12-09,,Baltazar Wiger Nordas,Srikar Doni,Srikar Doni,Baltazar Wiger Nordas,19.0,ITF,5.5,2.75,0.351,0.364,-0.034,5,0.8,False,3399778.0,lost,2:0,2026-12-11,6-7 4-6,10,won
+2026-12-09,,Petr Michnev,Lautaro A.Corthey,Lautaro A.Corthey,Petr Michnev,20.0,ITF,2.5,1.37,0.742,0.73,0.017,27,0.556,False,3399772.0,lost,2:0,2026-12-11,3-6 2-6,5,won
+2026-12-09,,Petr Michnev,Lautaro A.Corthey,Lautaro A.Corthey,Petr Michnev,20.0,ITF,3.5,1.83,0.604,0.546,0.104,27,0.556,False,3399772.0,lost,2:0,2026-12-11,3-6 2-6,5,won
+2026-12-09,,Petr Michnev,Lautaro A.Corthey,Lautaro A.Corthey,Petr Michnev,20.0,ITF,4.5,2.42,0.467,0.413,0.13,27,0.556,False,3399772.0,lost,2:0,2026-12-11,3-6 2-6,5,won
 2026-12-09,,Denise Hrdinkova,Amina Salibayeva,Amina Salibayeva,Denise Hrdinkova,5.3,ITF,4.5,1.4,0.653,0.714,-0.085,12,0.833,False,3399624.0,lost,2:1,2026-12-10,6-4 6-7 7-10,19,won
 2026-12-09,,Denise Hrdinkova,Amina Salibayeva,Amina Salibayeva,Denise Hrdinkova,5.3,ITF,5.5,1.65,0.535,0.606,-0.117,12,0.833,False,3399624.0,lost,2:1,2026-12-10,6-4 6-7 7-10,19,won
-2026-12-10,,Arthur Cazaux,Ivan Marrero Curbelo,Ivan Marrero Curbelo,Arthur Cazaux,9.0,Challenger/125,3.5,1.22,0.684,0.82,-0.166,15,1.0,False,3399784.0,pending,,,,,
-2026-12-10,,Arthur Cazaux,Ivan Marrero Curbelo,Ivan Marrero Curbelo,Arthur Cazaux,9.0,Challenger/125,4.5,1.4,0.55,0.714,-0.23,15,1.0,False,3399784.0,pending,,,,,
-2026-12-10,,Arthur Cazaux,Ivan Marrero Curbelo,Ivan Marrero Curbelo,Arthur Cazaux,9.0,Challenger/125,5.5,1.73,0.433,0.578,-0.251,15,1.0,False,3399784.0,pending,,,,,
-2026-12-10,,Nicolas Hollender,Mateus Alves,Nicolas Hollender,Mateus Alves,9.0,Challenger/125,4.5,1.19,0.55,0.84,-0.346,9,0.667,False,3399970.0,pending,,,,,
-2026-12-10,,Nicolas Hollender,Mateus Alves,Nicolas Hollender,Mateus Alves,9.0,Challenger/125,5.5,1.43,0.433,0.699,-0.381,9,0.667,False,3399970.0,pending,,,,,
-2026-12-10,,Oriol Roca Batalla,Joao Goncalves Ceolin,Joao Goncalves Ceolin,Oriol Roca Batalla,5.3,Challenger/125,5.5,1.45,0.717,0.69,0.039,17,0.941,True,3399986.0,pending,,,,,
-2026-12-10,,Vladyslav Orlov,Javier Barranco Cosano,Vladyslav Orlov,Javier Barranco Cosano,4.15,Challenger/125,5.5,1.35,0.717,0.741,-0.032,21,0.857,True,3399984.0,pending,,,,,
-2026-12-10,,Alen Mujakic,Manuel Mazza,Alen Mujakic,Manuel Mazza,5.1,ITF,5.5,1.51,0.536,0.662,-0.191,23,0.783,False,3399822.0,pending,,,,,
-2026-12-10,,Giannicola Misasi,Federico Valle,Federico Valle,Giannicola Misasi,5.75,ITF,5.5,1.57,0.536,0.637,-0.159,18,0.778,False,3400380.0,pending,,,,,
-2026-12-10,,Carel Aubriel Ngounoue,Noah Zamora,Carel Aubriel Ngounoue,Noah Zamora,6.4,ITF,5.5,1.6,0.536,0.625,-0.143,9,0.889,False,3400550.0,pending,,,,,
-2026-12-10,,Lautaro Correa Beguerie,Rodrigo Alujas,Lautaro Correa Beguerie,Rodrigo Alujas,7.9,ITF,4.5,1.49,0.468,0.671,-0.303,14,0.786,False,3400552.0,pending,,,,,
-2026-12-10,,Lautaro Correa Beguerie,Rodrigo Alujas,Lautaro Correa Beguerie,Rodrigo Alujas,7.9,ITF,5.5,1.83,0.352,0.546,-0.356,14,0.786,False,3400552.0,pending,,,,,
+2026-12-10,,Arthur Cazaux,Ivan Marrero Curbelo,Ivan Marrero Curbelo,Arthur Cazaux,9.0,Challenger/125,3.5,1.22,0.684,0.82,-0.166,15,1.0,False,3399784.0,lost,2:0,2026-12-11,0-6 0-6,0,lost
+2026-12-10,,Arthur Cazaux,Ivan Marrero Curbelo,Ivan Marrero Curbelo,Arthur Cazaux,9.0,Challenger/125,4.5,1.4,0.55,0.714,-0.23,15,1.0,False,3399784.0,lost,2:0,2026-12-11,0-6 0-6,0,lost
+2026-12-10,,Arthur Cazaux,Ivan Marrero Curbelo,Ivan Marrero Curbelo,Arthur Cazaux,9.0,Challenger/125,5.5,1.73,0.433,0.578,-0.251,15,1.0,False,3399784.0,lost,2:0,2026-12-11,0-6 0-6,0,lost
+2026-12-10,,Nicolas Hollender,Mateus Alves,Nicolas Hollender,Mateus Alves,9.0,Challenger/125,4.5,1.19,0.55,0.84,-0.346,9,0.667,False,3399970.0,lost,2:0,2026-12-11,2-6 2-6,4,lost
+2026-12-10,,Nicolas Hollender,Mateus Alves,Nicolas Hollender,Mateus Alves,9.0,Challenger/125,5.5,1.43,0.433,0.699,-0.381,9,0.667,False,3399970.0,lost,2:0,2026-12-11,2-6 2-6,4,lost
+2026-12-10,,Oriol Roca Batalla,Joao Goncalves Ceolin,Joao Goncalves Ceolin,Oriol Roca Batalla,5.3,Challenger/125,5.5,1.45,0.717,0.69,0.039,17,0.941,True,3399986.0,lost,2:0,2026-12-11,1-6 2-6,3,lost
+2026-12-10,,Vladyslav Orlov,Javier Barranco Cosano,Vladyslav Orlov,Javier Barranco Cosano,4.15,Challenger/125,5.5,1.35,0.717,0.741,-0.032,21,0.857,True,3399984.0,lost,2:0,2026-12-11,4-6 2-6,6,won
+2026-12-10,,Alen Mujakic,Manuel Mazza,Alen Mujakic,Manuel Mazza,5.1,ITF,5.5,1.51,0.536,0.662,-0.191,23,0.783,False,3399822.0,lost,2:0,2026-12-11,3-6 2-6,5,lost
+2026-12-10,,Giannicola Misasi,Federico Valle,Federico Valle,Giannicola Misasi,5.75,ITF,5.5,1.57,0.536,0.637,-0.159,18,0.778,False,3400380.0,lost,2:0,2026-12-11,4-6 6-7,10,won
+2026-12-10,,Carel Aubriel Ngounoue,Noah Zamora,Carel Aubriel Ngounoue,Noah Zamora,6.4,ITF,5.5,1.6,0.536,0.625,-0.143,9,0.889,False,3400550.0,lost,2:0,2026-12-11,6-7 4-6,10,won
+2026-12-10,,Lautaro Correa Beguerie,Rodrigo Alujas,Lautaro Correa Beguerie,Rodrigo Alujas,7.9,ITF,4.5,1.49,0.468,0.671,-0.303,14,0.786,False,3400552.0,lost,2:0,2026-12-11,3-6 5-7,8,won
+2026-12-10,,Lautaro Correa Beguerie,Rodrigo Alujas,Lautaro Correa Beguerie,Rodrigo Alujas,7.9,ITF,5.5,1.83,0.352,0.546,-0.356,14,0.786,False,3400552.0,lost,2:0,2026-12-11,3-6 5-7,8,won
 2026-12-10,,Archie Stewart,Aleksandar Govedarica,Aleksandar Govedarica,Archie Stewart,5.9,ITF,5.5,1.5,0.536,0.667,-0.196,6,0.833,False,3400092.0,pending,,,,,
-2026-12-10,,Ergi Kirkin,Muzammil Murtaza,Muzammil Murtaza,Ergi Kirkin,15.0,ITF,3.5,1.38,0.604,0.725,-0.166,15,0.933,False,3400264.0,pending,,,,,
-2026-12-10,,Ergi Kirkin,Muzammil Murtaza,Muzammil Murtaza,Ergi Kirkin,15.0,ITF,4.5,1.73,0.468,0.578,-0.191,15,0.933,False,3400264.0,pending,,,,,
-2026-12-10,,Ergi Kirkin,Muzammil Murtaza,Muzammil Murtaza,Ergi Kirkin,15.0,ITF,5.5,2.2,0.352,0.455,-0.225,15,0.933,False,3400264.0,pending,,,,,
+2026-12-10,,Ergi Kirkin,Muzammil Murtaza,Muzammil Murtaza,Ergi Kirkin,15.0,ITF,3.5,1.38,0.604,0.725,-0.166,15,0.933,False,3400264.0,lost,2:0,2026-12-11,,,
+2026-12-10,,Ergi Kirkin,Muzammil Murtaza,Muzammil Murtaza,Ergi Kirkin,15.0,ITF,4.5,1.73,0.468,0.578,-0.191,15,0.933,False,3400264.0,lost,2:0,2026-12-11,,,
+2026-12-10,,Ergi Kirkin,Muzammil Murtaza,Muzammil Murtaza,Ergi Kirkin,15.0,ITF,5.5,2.2,0.352,0.455,-0.225,15,0.933,False,3400264.0,lost,2:0,2026-12-11,,,
 2026-12-10,,Kristjan Tamm,Abraham Asaba,Abraham Asaba,Kristjan Tamm,5.75,ITF,5.5,1.46,0.536,0.685,-0.218,5,0.8,False,3400272.0,pending,,,,,
 2026-12-10,,Essa Qabazard,Kerem Yilmaz,Essa Qabazard,Kerem Yilmaz,6.8,ITF,5.5,1.63,0.536,0.613,-0.127,14,1.0,False,3400258.0,pending,,,,,
 2026-12-10,,Edoardo Cherie Ligniere,Tugra Duran,Tugra Duran,Edoardo Cherie Ligniere,11.0,ITF,3.5,1.38,0.604,0.725,-0.166,10,1.0,False,3400328.0,pending,,,,,
 2026-12-10,,Edoardo Cherie Ligniere,Tugra Duran,Tugra Duran,Edoardo Cherie Ligniere,11.0,ITF,4.5,1.7,0.468,0.588,-0.205,10,1.0,False,3400328.0,pending,,,,,
 2026-12-10,,Edoardo Cherie Ligniere,Tugra Duran,Tugra Duran,Edoardo Cherie Ligniere,11.0,ITF,5.5,2.12,0.352,0.472,-0.254,10,1.0,False,3400328.0,pending,,,,,
-2026-12-10,,Aran Teixido Garcia,Mao Mushika,Mao Mushika,Aran Teixido Garcia,5.15,ITF,5.5,1.54,0.536,0.649,-0.175,12,0.917,False,3400674.0,pending,,,,,
-2026-12-10,,Karla Popovic,Anna Dvorackova,Anna Dvorackova,Karla Popovic,5.1,ITF,5.5,1.52,0.536,0.658,-0.185,9,1.0,False,3400348.0,pending,,,,,
-2026-12-10,,Andre Lukosiute,Carolina Gasparini,Carolina Gasparini,Andre Lukosiute,5.25,ITF,5.5,1.56,0.536,0.641,-0.164,11,0.727,False,3400344.0,pending,,,,,
-2026-12-10,,Meriem Ben Ezzedine,Astrid Lew Yan Foon,Meriem Ben Ezzedine,Astrid Lew Yan Foon,11.0,ITF,3.5,1.37,0.604,0.73,-0.172,8,0.75,False,3400450.0,pending,,,,,
-2026-12-10,,Meriem Ben Ezzedine,Astrid Lew Yan Foon,Meriem Ben Ezzedine,Astrid Lew Yan Foon,11.0,ITF,4.5,1.69,0.468,0.592,-0.209,8,0.75,False,3400450.0,pending,,,,,
-2026-12-10,,Meriem Ben Ezzedine,Astrid Lew Yan Foon,Meriem Ben Ezzedine,Astrid Lew Yan Foon,11.0,ITF,5.5,2.1,0.352,0.476,-0.261,8,0.75,False,3400450.0,pending,,,,,
-2026-12-10,,Leticia Garcia Vidal,Gabriela Carvalho Bettoni,Gabriela Carvalho Bettoni,Leticia Garcia Vidal,7.4,ITF,4.5,1.5,0.468,0.667,-0.298,1,0.0,False,3400578.0,pending,,,,,
-2026-12-10,,Leticia Garcia Vidal,Gabriela Carvalho Bettoni,Gabriela Carvalho Bettoni,Leticia Garcia Vidal,7.4,ITF,5.5,1.82,0.352,0.549,-0.359,1,0.0,False,3400578.0,pending,,,,,
-2026-12-10,,Beatriz N.M.Rodrigues,Ana Candiotto,Beatriz N.M.Rodrigues,Ana Candiotto,6.0,ITF,5.5,1.65,0.536,0.606,-0.116,9,0.667,False,3400662.0,pending,,,,,
-2026-12-10,,Sol Ailin Larraya Guidi,Antonella Azambuja Werner,Antonella Azambuja Werner,Sol Ailin Larraya Guidi,5.0,ITF,5.5,1.52,0.536,0.658,-0.185,0,,False,,pending,,,,,
-2026-12-10,,Ashley Lahey,Chihiro Muramatsu,Chihiro Muramatsu,Ashley Lahey,6.0,ITF,5.5,1.63,0.536,0.613,-0.127,11,0.818,False,3400244.0,pending,,,,,
-2026-12-10,,Pranav Karthik,Gandharv Gourav Kothapalli,Gandharv Gourav Kothapalli,Pranav Karthik,4.85,ITF,5.5,1.49,0.628,0.671,-0.064,8,0.75,False,3400616.0,pending,,,,,
+2026-12-10,,Aran Teixido Garcia,Mao Mushika,Mao Mushika,Aran Teixido Garcia,5.15,ITF,5.5,1.54,0.536,0.649,-0.175,12,0.917,False,3400674.0,lost,2:1,2026-12-11,6-2 2-6 2-6,10,won
+2026-12-10,,Karla Popovic,Anna Dvorackova,Anna Dvorackova,Karla Popovic,5.1,ITF,5.5,1.52,0.536,0.658,-0.185,9,1.0,False,3400348.0,won,2:0,2026-12-11,6-4 6-3,12,won
+2026-12-10,,Andre Lukosiute,Carolina Gasparini,Carolina Gasparini,Andre Lukosiute,5.25,ITF,5.5,1.56,0.536,0.641,-0.164,11,0.727,False,3400344.0,won,2:1,2026-12-11,3-6 6-3 6-2,15,won
+2026-12-10,,Meriem Ben Ezzedine,Astrid Lew Yan Foon,Meriem Ben Ezzedine,Astrid Lew Yan Foon,11.0,ITF,3.5,1.37,0.604,0.73,-0.172,8,0.75,False,3400450.0,lost,2:0,2026-12-11,0-6 2-6,2,lost
+2026-12-10,,Meriem Ben Ezzedine,Astrid Lew Yan Foon,Meriem Ben Ezzedine,Astrid Lew Yan Foon,11.0,ITF,4.5,1.69,0.468,0.592,-0.209,8,0.75,False,3400450.0,lost,2:0,2026-12-11,0-6 2-6,2,lost
+2026-12-10,,Meriem Ben Ezzedine,Astrid Lew Yan Foon,Meriem Ben Ezzedine,Astrid Lew Yan Foon,11.0,ITF,5.5,2.1,0.352,0.476,-0.261,8,0.75,False,3400450.0,lost,2:0,2026-12-11,0-6 2-6,2,lost
+2026-12-10,,Leticia Garcia Vidal,Gabriela Carvalho Bettoni,Gabriela Carvalho Bettoni,Leticia Garcia Vidal,7.4,ITF,4.5,1.5,0.468,0.667,-0.298,1,0.0,False,3400578.0,lost,2:0,2026-12-11,5-7 1-6,6,won
+2026-12-10,,Leticia Garcia Vidal,Gabriela Carvalho Bettoni,Gabriela Carvalho Bettoni,Leticia Garcia Vidal,7.4,ITF,5.5,1.82,0.352,0.549,-0.359,1,0.0,False,3400578.0,lost,2:0,2026-12-11,5-7 1-6,6,won
+2026-12-10,,Beatriz N.M.Rodrigues,Ana Candiotto,Beatriz N.M.Rodrigues,Ana Candiotto,6.0,ITF,5.5,1.65,0.536,0.606,-0.116,9,0.667,False,3400662.0,lost,2:0,2026-12-11,1-6 1-6,2,lost
+2026-12-10,,Sol Ailin Larraya Guidi,Antonella Azambuja Werner,Antonella Azambuja Werner,Sol Ailin Larraya Guidi,5.0,ITF,5.5,1.52,0.536,0.658,-0.185,0,,False,,no_data,,2026-12-11,,,
+2026-12-10,,Ashley Lahey,Chihiro Muramatsu,Chihiro Muramatsu,Ashley Lahey,6.0,ITF,5.5,1.63,0.536,0.613,-0.127,11,0.818,False,3400244.0,lost,2:0,2026-12-11,2-6 1-6,3,lost
+2026-12-10,,Pranav Karthik,Gandharv Gourav Kothapalli,Gandharv Gourav Kothapalli,Pranav Karthik,4.85,ITF,5.5,1.49,0.628,0.671,-0.064,8,0.75,False,3400616.0,lost,2:0,2026-12-11,3-6 3-6,6,won
 2026-12-10,,Sajal Kesarwani,Saheb Sodhi,Sajal Kesarwani,Saheb Sodhi,11.0,ITF,3.5,1.35,0.604,0.741,-0.184,1,1.0,False,3400612.0,pending,,,,,
 2026-12-10,,Sajal Kesarwani,Saheb Sodhi,Sajal Kesarwani,Saheb Sodhi,11.0,ITF,4.5,1.68,0.468,0.595,-0.214,1,1.0,False,3400612.0,pending,,,,,
 2026-12-10,,Sajal Kesarwani,Saheb Sodhi,Sajal Kesarwani,Saheb Sodhi,11.0,ITF,5.5,2.07,0.352,0.483,-0.271,1,1.0,False,3400612.0,pending,,,,,
-2026-12-10,,Suraj R. Prabodh,Anup Bangargi,Anup Bangargi,Suraj R. Prabodh,5.6,ITF,5.5,1.55,0.536,0.645,-0.169,9,0.667,False,3400622.0,pending,,,,,
+2026-12-10,,Suraj R. Prabodh,Anup Bangargi,Anup Bangargi,Suraj R. Prabodh,5.6,ITF,5.5,1.55,0.536,0.645,-0.169,9,0.667,False,3400622.0,lost,2:0,2026-12-11,3-6 3-6,6,won
+2026-12-11,,Max Purcell,Filip Peliwo,Filip Peliwo,Max Purcell,7.2,Challenger/125,5.5,1.38,0.433,0.725,-0.402,0,,False,,pending,,,,,
+2026-12-11,,Felipe De Dios,Luciano Emanuel Ambrogi,Felipe De Dios,Luciano Emanuel Ambrogi,6.1,Challenger/125,5.5,1.43,0.642,0.699,-0.082,0,,False,,pending,,,,,
+2026-12-11,,Sandra Samir,Connie Ma,Sandra Samir,Connie Ma,8.2,ITF,4.5,1.6,0.468,0.625,-0.251,0,,False,,pending,,,,,
+2026-12-11,,Sandra Samir,Connie Ma,Sandra Samir,Connie Ma,8.2,ITF,5.5,1.92,0.352,0.521,-0.324,0,,False,,pending,,,,,
+2026-12-11,,Pranav Karthik,Keerthivassan Suresh,Keerthivassan Suresh,Pranav Karthik,5.4,ITF,5.5,1.55,0.536,0.645,-0.169,0,,False,,pending,,,,,

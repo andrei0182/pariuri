@@ -271,7 +271,7 @@ date,tournament,tour,player1,player2,recommended_player,opponent,rec_odds,market
 2026-12-04,,itf-m,Ali Yazdani,Mak Mikovic,Mak Mikovic,Ali Yazdani,2.57,2.32,10.8,3395305.0,lost,2:1,2026-12-05,,,
 2026-12-04,,itf-m,Stijn Paardekooper,Artur Kukasian,Stijn Paardekooper,Artur Kukasian,2.0,1.88,6.4,3395333.0,lost,2:0,2026-12-05,,,
 2026-12-04,,utr-m,Veljko Krstic,Julio Cesar Porras,Veljko Krstic,Julio Cesar Porras,3.5,3.3,6.1,3395537.0,lost,2:1,2026-12-05,,,
-2026-12-06,,utr-m,Pepijn Bastiaansen,Radek Chodora,Radek Chodora,Pepijn Bastiaansen,2.47,2.28,8.3,3396712.0,pending,,,,,
+2026-12-06,,utr-m,Pepijn Bastiaansen,Radek Chodora,Radek Chodora,Pepijn Bastiaansen,2.47,2.28,8.3,3396712.0,void,,2026-12-12,,,void
 2026-12-06,,itf-f,Matilde Mariani,Sofia Camila Rojas,Sofia Camila Rojas,Matilde Mariani,1.8,1.7,5.9,3396370.0,lost,2:0,2026-12-07,,,
 2026-12-07,,utr-m,Yash Chaurasia,Deepak Anantharamu,Deepak Anantharamu,Yash Chaurasia,2.22,2.1,5.7,3397874.0,lost,2:0,2026-12-08,,,
 2026-12-07,,utr-f,Leticia Romanova,Victoria Borodulina,Victoria Borodulina,Leticia Romanova,2.22,2.1,5.7,3396910.0,lost,2:0,2026-12-08,,,
@@ -290,3 +290,9 @@ date,tournament,tour,player1,player2,recommended_player,opponent,rec_odds,market
 2026-12-10,,itf-f,Hanna Chang,Victoria Hu,Hanna Chang,Victoria Hu,1.63,1.54,5.8,3400588.0,lost,2:0,2026-12-11,,,
 2026-12-10,,utr-m,Juliusz Bienkiewicz,Rein Koenders,Rein Koenders,Juliusz Bienkiewicz,2.27,2.15,5.6,3400412.0,won,2:1,2026-12-11,,,
 2026-12-10,,itf-m,Tomas Re,Valentin Garay,Valentin Garay,Tomas Re,3.05,2.9,5.2,3400502.0,won,2:1,2026-12-11,,,
+2026-12-12,,utr-m,Yash Chaurasia,Saheb Sodhi,Yash Chaurasia,Saheb Sodhi,3.3,2.4,37.5,3401544.0,pending,,,,,
+2026-12-12,,itf-f,Victoria Hu,Aran Teixido Garcia,Aran Teixido Garcia,Victoria Hu,2.12,1.89,12.2,3401510.0,pending,,,,,
+2026-12-12,,utr-m,Anup Bangargi,Keerthivassan Suresh,Anup Bangargi,Keerthivassan Suresh,3.3,3.02,9.3,3401458.0,pending,,,,,
+2026-12-12,,utr-m,Asier Ayllon Prado,Thomas Drayton,Asier Ayllon Prado,Thomas Drayton,2.47,2.3,7.4,3401574.0,pending,,,,,
+2026-12-12,,utr-m,Antoine Mayoral,Theo Coats,Theo Coats,Antoine Mayoral,1.5,1.4,7.1,3401588.0,pending,,,,,
+2026-12-12,,utr-f,Mia Wainwright,Mia Chudejova,Mia Wainwright,Mia Chudejova,2.07,1.95,6.2,3401556.0,pending,,,,,

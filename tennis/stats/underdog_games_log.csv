@@ -2083,15 +2083,15 @@ date,tournament,player1,player2,recommended_player,opponent,dog_odds,level,games
 2026-12-09,,Nicolas Baena,Micah Braswell,Nicolas Baena,Micah Braswell,7.9,ITF,4.5,1.48,0.467,0.676,-0.309,6,0.833,False,3399452.0,lost,2:1,2026-12-10,3-6 7-8 3-6,13,void
 2026-12-09,,Nicolas Baena,Micah Braswell,Nicolas Baena,Micah Braswell,7.9,ITF,5.5,1.82,0.351,0.549,-0.361,6,0.833,False,3399452.0,lost,2:1,2026-12-10,3-6 7-8 3-6,13,void
 2026-12-09,,Rafael Alfonso De Alba Valdes,Gianluca Brunkow,Rafael Alfonso De Alba Valdes,Gianluca Brunkow,6.0,ITF,5.5,1.6,0.535,0.625,-0.144,19,0.789,False,3399450.0,lost,2:0,2026-12-10,4-6 0-6,4,lost
-2026-12-09,,Olaf Pieczkowski,Jan Chlodnicki,Jan Chlodnicki,Olaf Pieczkowski,5.0,ITF,5.5,1.5,0.535,0.667,-0.197,0,,False,,no_data,,2026-12-10,,,
+2026-12-09,,Olaf Pieczkowski,Jan Chlodnicki,Jan Chlodnicki,Olaf Pieczkowski,5.0,ITF,5.5,1.5,0.535,0.667,-0.197,0,,False,,void,,2026-12-15,,,void
 2026-12-09,,Niels Villard,Ahmad Nael Qureshi,Ahmad Nael Qureshi,Niels Villard,7.3,ITF,4.5,1.45,0.467,0.69,-0.323,11,0.909,False,3398832.0,lost,2:0,2026-12-10,2-6 3-6,5,won
 2026-12-09,,Niels Villard,Ahmad Nael Qureshi,Ahmad Nael Qureshi,Niels Villard,7.3,ITF,5.5,1.74,0.351,0.575,-0.389,11,0.909,False,3398832.0,lost,2:0,2026-12-10,2-6 3-6,5,lost
-2026-12-09,,Hanna Chang,Irina Fetecau,Irina Fetecau,Hanna Chang,4.8,ITF,5.5,1.5,0.627,0.667,-0.059,0,,False,,no_data,,2026-12-10,,,
+2026-12-09,,Hanna Chang,Irina Fetecau,Irina Fetecau,Hanna Chang,4.8,ITF,5.5,1.5,0.627,0.667,-0.059,0,,False,,void,,2026-12-15,,,void
 2026-12-09,,Camila Rodero Contreras,Natalia Klys,Natalia Klys,Camila Rodero Contreras,11.0,ITF,3.5,1.43,0.604,0.699,-0.137,19,0.632,False,3399482.0,lost,2:1,2026-12-10,0-6 6-3 3-6,9,won
 2026-12-09,,Camila Rodero Contreras,Natalia Klys,Natalia Klys,Camila Rodero Contreras,11.0,ITF,4.5,1.77,0.467,0.565,-0.173,19,0.632,False,3399482.0,lost,2:1,2026-12-10,0-6 6-3 3-6,9,won
 2026-12-09,,Camila Rodero Contreras,Natalia Klys,Natalia Klys,Camila Rodero Contreras,11.0,ITF,5.5,2.25,0.351,0.444,-0.21,19,0.632,False,3399482.0,lost,2:1,2026-12-10,0-6 6-3 3-6,9,won
-2026-12-09,,Marie Charlotte Vogt,Ireland O'brien,Ireland O'brien,Marie Charlotte Vogt,8.9,ITF,4.5,1.63,0.467,0.613,-0.239,2,0.5,False,3399478.0,pending,,,,,
-2026-12-09,,Marie Charlotte Vogt,Ireland O'brien,Ireland O'brien,Marie Charlotte Vogt,8.9,ITF,5.5,2.02,0.351,0.495,-0.291,2,0.5,False,3399478.0,pending,,,,,
+2026-12-09,,Marie Charlotte Vogt,Ireland O'brien,Ireland O'brien,Marie Charlotte Vogt,8.9,ITF,4.5,1.63,0.467,0.613,-0.239,2,0.5,False,3399478.0,void,,2026-12-15,,,void
+2026-12-09,,Marie Charlotte Vogt,Ireland O'brien,Ireland O'brien,Marie Charlotte Vogt,8.9,ITF,5.5,2.02,0.351,0.495,-0.291,2,0.5,False,3399478.0,void,,2026-12-15,,,void
 2026-12-09,,Sun Min Ha,Gyeong Seo Lee,Sun Min Ha,Gyeong Seo Lee,4.65,ITF,5.5,1.5,0.627,0.667,-0.059,7,0.857,False,3398496.0,lost,2:0,2026-12-10,3-6 5-7,8,won
 2026-12-09,,Hibah Shaikh,Isabel Pascual Montalvo,Isabel Pascual Montalvo,Hibah Shaikh,6.4,ITF,4.5,1.44,0.653,0.694,-0.059,18,0.833,False,3399912.0,won,2:1,2026-12-10,6-3 4-6 6-1,16,won
 2026-12-09,,Hibah Shaikh,Isabel Pascual Montalvo,Isabel Pascual Montalvo,Hibah Shaikh,6.4,ITF,5.5,1.72,0.535,0.581,-0.079,18,0.833,False,3399912.0,won,2:1,2026-12-10,6-3 4-6 6-1,16,won
@@ -2158,22 +2158,63 @@ date,tournament,player1,player2,recommended_player,opponent,dog_odds,level,games
 2026-12-13,,Katarina Kuzmova,Connie Ma,Katarina Kuzmova,Connie Ma,5.0,ITF,5.5,1.5,0.537,0.667,-0.195,26,0.923,False,3401860.0,won,2:0,2026-12-14,7-5 6-3,13,won
 2026-12-13,,Jiri Jindacek,Jaroslav Pospisil,Jiri Jindacek,Jaroslav Pospisil,8.0,ITF,4.5,1.46,0.469,0.685,-0.316,10,0.9,False,3401994.0,lost,2:0,2026-12-14,3-6 6-7,9,won
 2026-12-13,,Jiri Jindacek,Jaroslav Pospisil,Jiri Jindacek,Jaroslav Pospisil,8.0,ITF,5.5,1.74,0.354,0.575,-0.384,10,0.9,False,3401994.0,lost,2:0,2026-12-14,3-6 6-7,9,won
-2026-12-14,,Markus Malaszszak,Marat Sharipov,Markus Malaszszak,Marat Sharipov,7.1,Challenger/125,4.5,1.22,0.549,0.82,-0.33,19,0.895,False,3401956.0,pending,,,,,
-2026-12-14,,Markus Malaszszak,Marat Sharipov,Markus Malaszszak,Marat Sharipov,7.1,Challenger/125,5.5,1.5,0.433,0.667,-0.351,19,0.895,False,3401956.0,pending,,,,,
-2026-12-14,,Parth Aggarwal,S.D.Prajwal Dev,Parth Aggarwal,S.D.Prajwal Dev,4.7,Challenger/125,5.5,1.47,0.696,0.68,0.023,14,0.643,False,3402960.0,pending,,,,,
-2026-12-14,,Leonid Sheyngezikht,Giorgio Tabacco,Leonid Sheyngezikht,Giorgio Tabacco,6.6,Challenger/125,4.5,1.32,0.743,0.758,-0.019,16,0.75,False,3402086.0,pending,,,,,
-2026-12-14,,Leonid Sheyngezikht,Giorgio Tabacco,Leonid Sheyngezikht,Giorgio Tabacco,6.6,Challenger/125,5.5,1.55,0.642,0.645,-0.005,16,0.75,False,3402086.0,pending,,,,,
-2026-12-14,,Sergio Luis Hernandez Ramirez,Lorenzo Sverzut Corsini,Lorenzo Sverzut Corsini,Sergio Luis Hernandez Ramirez,6.5,Challenger/125,5.5,1.55,0.642,0.645,-0.005,15,0.8,False,3403094.0,pending,,,,,
-2026-12-14,,Tomas Martinez,Enrique Bogo,Enrique Bogo,Tomas Martinez,7.6,Challenger/125,4.5,1.41,0.549,0.709,-0.226,13,0.923,False,3403090.0,pending,,,,,
-2026-12-14,,Tomas Martinez,Enrique Bogo,Enrique Bogo,Tomas Martinez,7.6,Challenger/125,5.5,1.72,0.433,0.581,-0.256,13,0.923,False,3403090.0,pending,,,,,
-2026-12-14,,Joao Goncalves Ceolin,Tsz Fu Wong,Tsz Fu Wong,Joao Goncalves Ceolin,7.9,Challenger/125,4.5,1.44,0.549,0.694,-0.209,16,0.75,False,3403092.0,pending,,,,,
-2026-12-14,,Joao Goncalves Ceolin,Tsz Fu Wong,Tsz Fu Wong,Joao Goncalves Ceolin,7.9,Challenger/125,5.5,1.74,0.433,0.575,-0.247,16,0.75,False,3403092.0,pending,,,,,
-2026-12-14,,Jenny Lim,Lucrezia Stefanini,Jenny Lim,Lucrezia Stefanini,5.1,Challenger/125,4.5,1.3,0.81,0.769,0.054,17,0.941,True,3402386.0,pending,,,,,
-2026-12-14,,Jenny Lim,Lucrezia Stefanini,Jenny Lim,Lucrezia Stefanini,5.1,Challenger/125,5.5,1.5,0.715,0.667,0.072,17,0.941,True,3402386.0,pending,,,,,
-2026-12-14,,Joanna Garland,Lucie Nguyen Tan,Lucie Nguyen Tan,Joanna Garland,8.5,Challenger/125,3.5,1.3,0.684,0.769,-0.11,20,0.75,False,3402388.0,pending,,,,,
-2026-12-14,,Joanna Garland,Lucie Nguyen Tan,Lucie Nguyen Tan,Joanna Garland,8.5,Challenger/125,4.5,1.53,0.549,0.654,-0.16,20,0.75,False,3402388.0,pending,,,,,
-2026-12-14,,Joanna Garland,Lucie Nguyen Tan,Lucie Nguyen Tan,Joanna Garland,8.5,Challenger/125,5.5,1.88,0.433,0.532,-0.187,20,0.75,False,3402388.0,pending,,,,,
-2026-12-14,,Emma Lene,Maria Timofeeva,Emma Lene,Maria Timofeeva,6.1,Challenger/125,4.5,1.35,0.81,0.741,0.094,11,0.909,True,3402398.0,pending,,,,,
-2026-12-14,,Emma Lene,Maria Timofeeva,Emma Lene,Maria Timofeeva,6.1,Challenger/125,5.5,1.55,0.715,0.645,0.108,11,0.909,True,3402398.0,pending,,,,,
-2026-12-14,,Mariam Bolkvadze,Liv Boulard,Liv Boulard,Mariam Bolkvadze,5.85,Challenger/125,4.5,1.35,0.81,0.741,0.094,21,0.857,True,3403104.0,pending,,,,,
-2026-12-14,,Mariam Bolkvadze,Liv Boulard,Liv Boulard,Mariam Bolkvadze,5.85,Challenger/125,5.5,1.58,0.715,0.633,0.129,21,0.857,True,3403104.0,pending,,,,,
+2026-12-14,,Markus Malaszszak,Marat Sharipov,Markus Malaszszak,Marat Sharipov,7.1,Challenger/125,4.5,1.22,0.549,0.82,-0.33,19,0.895,False,3401956.0,lost,2:0,2026-12-15,3-6 2-6,5,won
+2026-12-14,,Markus Malaszszak,Marat Sharipov,Markus Malaszszak,Marat Sharipov,7.1,Challenger/125,5.5,1.5,0.433,0.667,-0.351,19,0.895,False,3401956.0,lost,2:0,2026-12-15,3-6 2-6,5,lost
+2026-12-14,,Parth Aggarwal,S.D.Prajwal Dev,Parth Aggarwal,S.D.Prajwal Dev,4.7,Challenger/125,5.5,1.47,0.696,0.68,0.023,14,0.643,False,3402960.0,lost,2:0,2026-12-15,1-6 2-6,3,lost
+2026-12-14,,Leonid Sheyngezikht,Giorgio Tabacco,Leonid Sheyngezikht,Giorgio Tabacco,6.6,Challenger/125,4.5,1.32,0.743,0.758,-0.019,16,0.75,False,3402086.0,lost,2:0,2026-12-15,2-6 0-6,2,lost
+2026-12-14,,Leonid Sheyngezikht,Giorgio Tabacco,Leonid Sheyngezikht,Giorgio Tabacco,6.6,Challenger/125,5.5,1.55,0.642,0.645,-0.005,16,0.75,False,3402086.0,lost,2:0,2026-12-15,2-6 0-6,2,lost
+2026-12-14,,Sergio Luis Hernandez Ramirez,Lorenzo Sverzut Corsini,Lorenzo Sverzut Corsini,Sergio Luis Hernandez Ramirez,6.5,Challenger/125,5.5,1.55,0.642,0.645,-0.005,15,0.8,False,3403094.0,lost,2:0,2026-12-15,3-6 3-6,6,won
+2026-12-14,,Tomas Martinez,Enrique Bogo,Enrique Bogo,Tomas Martinez,7.6,Challenger/125,4.5,1.41,0.549,0.709,-0.226,13,0.923,False,3403090.0,lost,2:0,2026-12-15,3-6 4-6,7,won
+2026-12-14,,Tomas Martinez,Enrique Bogo,Enrique Bogo,Tomas Martinez,7.6,Challenger/125,5.5,1.72,0.433,0.581,-0.256,13,0.923,False,3403090.0,lost,2:0,2026-12-15,3-6 4-6,7,won
+2026-12-14,,Joao Goncalves Ceolin,Tsz Fu Wong,Tsz Fu Wong,Joao Goncalves Ceolin,7.9,Challenger/125,4.5,1.44,0.549,0.694,-0.209,16,0.75,False,3403092.0,lost,2:0,2026-12-15,1-6 1-6,2,lost
+2026-12-14,,Joao Goncalves Ceolin,Tsz Fu Wong,Tsz Fu Wong,Joao Goncalves Ceolin,7.9,Challenger/125,5.5,1.74,0.433,0.575,-0.247,16,0.75,False,3403092.0,lost,2:0,2026-12-15,1-6 1-6,2,lost
+2026-12-14,,Jenny Lim,Lucrezia Stefanini,Jenny Lim,Lucrezia Stefanini,5.1,Challenger/125,4.5,1.3,0.81,0.769,0.054,17,0.941,True,3402386.0,won,2:0,2026-12-15,6-4 6-4,12,won
+2026-12-14,,Jenny Lim,Lucrezia Stefanini,Jenny Lim,Lucrezia Stefanini,5.1,Challenger/125,5.5,1.5,0.715,0.667,0.072,17,0.941,True,3402386.0,won,2:0,2026-12-15,6-4 6-4,12,won
+2026-12-14,,Joanna Garland,Lucie Nguyen Tan,Lucie Nguyen Tan,Joanna Garland,8.5,Challenger/125,3.5,1.3,0.684,0.769,-0.11,20,0.75,False,3402388.0,lost,2:0,2026-12-15,1-6 1-6,2,lost
+2026-12-14,,Joanna Garland,Lucie Nguyen Tan,Lucie Nguyen Tan,Joanna Garland,8.5,Challenger/125,4.5,1.53,0.549,0.654,-0.16,20,0.75,False,3402388.0,lost,2:0,2026-12-15,1-6 1-6,2,lost
+2026-12-14,,Joanna Garland,Lucie Nguyen Tan,Lucie Nguyen Tan,Joanna Garland,8.5,Challenger/125,5.5,1.88,0.433,0.532,-0.187,20,0.75,False,3402388.0,lost,2:0,2026-12-15,1-6 1-6,2,lost
+2026-12-14,,Emma Lene,Maria Timofeeva,Emma Lene,Maria Timofeeva,6.1,Challenger/125,4.5,1.35,0.81,0.741,0.094,11,0.909,True,3402398.0,lost,2:0,2026-12-15,4-6 1-6,5,won
+2026-12-14,,Emma Lene,Maria Timofeeva,Emma Lene,Maria Timofeeva,6.1,Challenger/125,5.5,1.55,0.715,0.645,0.108,11,0.909,True,3402398.0,lost,2:0,2026-12-15,4-6 1-6,5,lost
+2026-12-14,,Mariam Bolkvadze,Liv Boulard,Liv Boulard,Mariam Bolkvadze,5.85,Challenger/125,4.5,1.35,0.81,0.741,0.094,21,0.857,True,3403104.0,won,1:0,2026-12-15,6-1,6,void
+2026-12-14,,Mariam Bolkvadze,Liv Boulard,Liv Boulard,Mariam Bolkvadze,5.85,Challenger/125,5.5,1.58,0.715,0.633,0.129,21,0.857,True,3403104.0,won,1:0,2026-12-15,6-1,6,void
+2026-12-15,,Hayato Matsuoka,Jesse Delaney,Jesse Delaney,Hayato Matsuoka,8.0,Challenger/125,4.5,1.35,0.549,0.741,-0.258,25,0.8,False,3403538.0,pending,,,,,
+2026-12-15,,Hayato Matsuoka,Jesse Delaney,Jesse Delaney,Hayato Matsuoka,8.0,Challenger/125,5.5,1.62,0.433,0.617,-0.298,25,0.8,False,3403538.0,pending,,,,,
+2026-12-15,,Ivan Marrero Curbelo,Buvaysar Gadamauri,Ivan Marrero Curbelo,Buvaysar Gadamauri,4.9,Challenger/125,5.5,1.32,0.715,0.758,-0.056,16,0.938,True,3402084.0,pending,,,,,
+2026-12-15,,Oriol Roca Batalla,Nicolas Oliveira,Nicolas Oliveira,Oriol Roca Batalla,4.85,Challenger/125,5.5,1.41,0.715,0.709,0.008,10,1.0,True,3402408.0,pending,,,,,
+2026-12-15,,Carlos Eduardo Lino,Alvaro Guillen Meza,Carlos Eduardo Lino,Alvaro Guillen Meza,12.0,Challenger/125,3.5,1.3,0.685,0.769,-0.11,5,1.0,False,3402412.0,pending,,,,,
+2026-12-15,,Carlos Eduardo Lino,Alvaro Guillen Meza,Carlos Eduardo Lino,Alvaro Guillen Meza,12.0,Challenger/125,4.5,1.63,0.549,0.613,-0.104,5,1.0,False,3402412.0,pending,,,,,
+2026-12-15,,Carlos Eduardo Lino,Alvaro Guillen Meza,Carlos Eduardo Lino,Alvaro Guillen Meza,12.0,Challenger/125,5.5,1.97,0.433,0.508,-0.146,5,1.0,False,3402412.0,pending,,,,,
+2026-12-15,,Gonzalo Villanueva,Nicolas Zanellato,Nicolas Zanellato,Gonzalo Villanueva,4.65,Challenger/125,5.5,1.31,0.715,0.763,-0.063,22,0.864,True,3402424.0,pending,,,,,
+2026-12-15,,Vladyslav Orlov,Fermin Tenti,Fermin Tenti,Vladyslav Orlov,4.7,Challenger/125,5.5,1.43,0.697,0.699,-0.003,23,0.652,False,3402420.0,pending,,,,,
+2026-12-15,,Victor Hugo Remondy Pagotto,Nicolas Kicker,Victor Hugo Remondy Pagotto,Nicolas Kicker,6.5,Challenger/125,4.5,1.32,0.743,0.758,-0.019,24,0.833,False,3402422.0,pending,,,,,
+2026-12-15,,Victor Hugo Remondy Pagotto,Nicolas Kicker,Victor Hugo Remondy Pagotto,Nicolas Kicker,6.5,Challenger/125,5.5,1.55,0.642,0.645,-0.005,24,0.833,False,3402422.0,pending,,,,,
+2026-12-15,,Juan Sebastian Osorio,Boris Arias,Boris Arias,Juan Sebastian Osorio,6.0,Challenger/125,5.5,1.3,0.642,0.769,-0.166,11,0.727,False,3402844.0,pending,,,,,
+2026-12-15,,Diego Eduardo Munoz Navia,Mateus Alves,Diego Eduardo Munoz Navia,Mateus Alves,13.0,Challenger/125,4.5,1.28,0.549,0.781,-0.297,0,,False,3402840.0,pending,,,,,
+2026-12-15,,Diego Eduardo Munoz Navia,Mateus Alves,Diego Eduardo Munoz Navia,Mateus Alves,13.0,Challenger/125,5.5,1.54,0.433,0.649,-0.333,0,,False,3402840.0,pending,,,,,
+2026-12-15,,Keshav Chopra,Luis Carlos Alvarez Valdes,Keshav Chopra,Luis Carlos Alvarez Valdes,7.3,Challenger/125,4.5,1.35,0.549,0.741,-0.258,19,0.842,False,3402852.0,pending,,,,,
+2026-12-15,,Keshav Chopra,Luis Carlos Alvarez Valdes,Keshav Chopra,Luis Carlos Alvarez Valdes,7.3,Challenger/125,5.5,1.53,0.433,0.654,-0.337,19,0.842,False,3402852.0,pending,,,,,
+2026-12-15,,Valerio Aboian,Ryan Dickerson,Ryan Dickerson,Valerio Aboian,5.5,Challenger/125,5.5,1.33,0.642,0.752,-0.147,15,0.8,False,3402838.0,pending,,,,,
+2026-12-15,,Santiago Lora,Adhithya Ganesan,Santiago Lora,Adhithya Ganesan,4.85,Challenger/125,5.5,1.39,0.715,0.719,-0.006,13,0.923,True,3404122.0,pending,,,,,
+2026-12-15,,Nicolas Hollender,Lorenzo Claverie,Nicolas Hollender,Lorenzo Claverie,6.7,Challenger/125,4.5,1.26,0.743,0.794,-0.064,10,0.7,False,3404124.0,pending,,,,,
+2026-12-15,,Nicolas Hollender,Lorenzo Claverie,Nicolas Hollender,Lorenzo Claverie,6.7,Challenger/125,5.5,1.54,0.642,0.649,-0.012,10,0.7,False,3404124.0,pending,,,,,
+2026-12-15,,Greet Minnen,Gina Feistel,Gina Feistel,Greet Minnen,6.4,Challenger/125,4.5,1.38,0.811,0.725,0.119,18,0.889,True,3402396.0,pending,,,,,
+2026-12-15,,Greet Minnen,Gina Feistel,Gina Feistel,Greet Minnen,6.4,Challenger/125,5.5,1.65,0.715,0.606,0.18,18,0.889,True,3402396.0,pending,,,,,
+2026-12-15,,Ekaterina Alexandrova,Weronika Falkowska,Weronika Falkowska,Ekaterina Alexandrova,5.6,Challenger/125,5.5,1.45,0.715,0.69,0.037,22,1.0,True,3402376.0,pending,,,,,
+2026-12-15,,Kai Milburn,Jack Loutit,Kai Milburn,Jack Loutit,5.35,ITF,5.5,1.5,0.535,0.667,-0.197,2,1.0,False,3403426.0,pending,,,,,
+2026-12-15,,Elias Julian Werner,Jacob Bradshaw,Elias Julian Werner,Jacob Bradshaw,10.0,ITF,4.5,1.57,0.469,0.637,-0.264,12,0.833,False,3403446.0,pending,,,,,
+2026-12-15,,Elias Julian Werner,Jacob Bradshaw,Elias Julian Werner,Jacob Bradshaw,10.0,ITF,5.5,1.85,0.354,0.541,-0.344,12,0.833,False,3403446.0,pending,,,,,
+2026-12-15,,Ignacio Becerra Otarola,Bastian Malla,Ignacio Becerra Otarola,Bastian Malla,7.4,ITF,4.5,1.44,0.469,0.694,-0.325,0,,False,,pending,,,,,
+2026-12-15,,Ignacio Becerra Otarola,Bastian Malla,Ignacio Becerra Otarola,Bastian Malla,7.4,ITF,5.5,1.8,0.354,0.556,-0.362,0,,False,,pending,,,,,
+2026-12-15,,Matilde Paoletti,Sara Husar,Sara Husar,Matilde Paoletti,13.0,ITF,3.5,1.47,0.604,0.68,-0.112,15,0.667,False,3404022.0,pending,,,,,
+2026-12-15,,Matilde Paoletti,Sara Husar,Sara Husar,Matilde Paoletti,13.0,ITF,4.5,1.8,0.469,0.556,-0.157,15,0.667,False,3404022.0,pending,,,,,
+2026-12-15,,Matilde Paoletti,Sara Husar,Sara Husar,Matilde Paoletti,13.0,ITF,5.5,2.35,0.354,0.426,-0.167,15,0.667,False,3404022.0,pending,,,,,
+2026-12-15,,Una Misic,Kayo Nishimura,Una Misic,Kayo Nishimura,20.0,ITF,2.5,1.36,0.741,0.735,0.008,1,1.0,False,3403472.0,pending,,,,,
+2026-12-15,,Una Misic,Kayo Nishimura,Una Misic,Kayo Nishimura,20.0,ITF,3.5,1.76,0.604,0.568,0.064,1,1.0,False,3403472.0,pending,,,,,
+2026-12-15,,Una Misic,Kayo Nishimura,Una Misic,Kayo Nishimura,20.0,ITF,4.5,2.35,0.469,0.426,0.101,1,1.0,False,3403472.0,pending,,,,,
+2026-12-15,,Mika Buchnik,Ashley Lahey,Mika Buchnik,Ashley Lahey,5.25,ITF,5.5,1.55,0.535,0.645,-0.17,12,0.833,False,3403466.0,pending,,,,,
+2026-12-15,,Emma Tran,Astra Sharma,Emma Tran,Astra Sharma,18.0,ITF,3.5,1.59,0.604,0.629,-0.039,10,0.9,False,3403502.0,pending,,,,,
+2026-12-15,,Emma Tran,Astra Sharma,Emma Tran,Astra Sharma,18.0,ITF,4.5,2.07,0.469,0.483,-0.03,10,0.9,False,3403502.0,pending,,,,,
+2026-12-15,,Emma Tran,Astra Sharma,Emma Tran,Astra Sharma,18.0,ITF,5.5,2.72,0.354,0.368,-0.036,10,0.9,False,3403502.0,pending,,,,,
+2026-12-15,,Jennifer Rosa Dourado,Sol Ailin Larraya Guidi,Jennifer Rosa Dourado,Sol Ailin Larraya Guidi,11.0,ITF,3.5,1.41,0.604,0.709,-0.148,19,0.684,False,3404008.0,pending,,,,,
+2026-12-15,,Jennifer Rosa Dourado,Sol Ailin Larraya Guidi,Jennifer Rosa Dourado,Sol Ailin Larraya Guidi,11.0,ITF,4.5,1.75,0.469,0.571,-0.18,19,0.684,False,3404008.0,pending,,,,,
+2026-12-15,,Jennifer Rosa Dourado,Sol Ailin Larraya Guidi,Jennifer Rosa Dourado,Sol Ailin Larraya Guidi,11.0,ITF,5.5,2.2,0.354,0.455,-0.22,19,0.684,False,3404008.0,pending,,,,,

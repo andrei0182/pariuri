@@ -22,6 +22,7 @@ tournament_slug,surface
 /antalya-35-itf/2026/wta-women/,Clay
 /antalya-36-itf/2026/wta-women/,Clay
 /antalya-37-itf/2026/wta-women/,Clay
+/antalya-38-itf/2026/wta-women/,Clay
 /antalya-5-wta/2026/wta-women/,Clay
 /antalya-50-itf/2026/wta-women/,Clay
 /antofagasta-challenger/2026/atp-men/,Clay
@@ -74,6 +75,7 @@ tournament_slug,surface
 /bistrita-itf/2026/wta-women/,Clay
 /blois-itf/2026/wta-women/,Clay
 /bloomfield-hills-challenger/2026/atp-men/,Hard
+/blumenau-challenger/2026/atp-men/,Clay
 /boca-raton-3-itf/2026/wta-women/,Clay
 /boca-raton-5-itf/2026/wta-women/,Clay
 /boca-raton-6-itf/2026/wta-women/,Clay
@@ -249,6 +251,7 @@ tournament_slug,surface
 /guangzhou-2-challenger/2026/atp-men/,Hard
 /guangzhou-challenger/2026/atp-men/,Hard
 /guangzhou/2026/wta-women/,Hard
+/guanzate-challenger/2026/atp-men/,Indoors
 /guayaquil-challenger/2026/atp-men/,Clay
 /guimaraes-itf/2026/wta-women/,Hard
 /guiyang-itf/2026/wta-women/,Hard
@@ -290,6 +293,7 @@ tournament_slug,surface
 /horb-itf/2026/wta-women/,Clay
 /houston/2026/atp-men/,Clay
 /hua-hin-6-itf/2026/wta-women/,Hard
+/hua-hin-7-itf/2026/wta-women/,Hard
 /huamantla-3-itf/2026/wta-women/,Hard
 /huamantla-4-itf/2026/wta-women/,Hard
 /huamantla-6-itf/2026/wta-women/,Hard
@@ -375,6 +379,7 @@ tournament_slug,surface
 /kyoto-itf/2026/wta-women/,Indoors
 /la-bisbal/2026/wta-women/,Clay
 /la-marsa-itf/2026/wta-women/,Hard
+/la-paz-2-challenger/2026/atp-men/,Clay
 /la-paz-challenger/2026/atp-men/,Clay
 /lagos-port-itf/2026/wta-women/,Hard
 /lakewood-2-itf/2026/wta-women/,Hard
@@ -393,7 +398,9 @@ tournament_slug,surface
 /liege-challenger/2026/atp-men/,Clay
 /lima-11-itf/2026/wta-women/,Clay
 /lima-13-itf/2026/wta-women/,Clay
+/lima-14-itf/2026/wta-women/,Clay
 /lima-3-challenger/2026/atp-men/,Clay
+/limoges/2026/wta-women/,Indoors
 /lincoln-challenger/2026/atp-men/,Hard
 /lincoln-itf/2026/wta-women/,Indoors
 /linz/2026/wta-women/,Clay
@@ -500,6 +507,7 @@ tournament_slug,surface
 /monastir-60-itf/2026/wta-women/,Hard
 /monastir-61-itf/2026/wta-women/,Hard
 /monastir-62-itf/2026/wta-women/,Hard
+/monastir-63-itf/2026/wta-women/,Hard
 /monastir-challenger/2026/atp-men/,Hard
 /monte-carlo/2026/atp-men/,Clay
 /montemor-o-novo-itf/2026/wta-women/,Hard
@@ -533,6 +541,7 @@ tournament_slug,surface
 /ningbo-wta/2026/wta-women/,Hard
 /nogent-sur-marne-itf/2026/wta-women/,Clay
 /nonthaburi-3-challenger/2026/atp-men/,Hard
+/nonthaburi-4-challenger/2026/atp-men/,Hard
 /norman-itf/2026/wta-women/,Hard
 /nottingham-3-challenger/2026/atp-men/,Grass
 /nottingham-3-itf/2026/wta-women/,Hard
@@ -605,6 +614,7 @@ tournament_slug,surface
 /pretoria-itf/2026/wta-women/,Hard
 /prostejov-challenger/2026/atp-men/,Clay
 /punta-cana-2-itf/2026/wta-women/,Clay
+/punta-cana-3-itf/2026/wta-women/,Clay
 /punta-cana-itf/2026/wta-women/,Clay
 /qian-daohu-itf/2026/wta-women/,Hard
 /quebec-city-challenger/2026/atp-men/,Hard
@@ -716,6 +726,7 @@ tournament_slug,surface
 /singapore-6-itf/2026/wta-women/,Indoors
 /singapore-7-itf/2026/wta-women/,Indoors
 /singapore-8-itf/2026/wta-women/,Indoors
+/singapore-9-itf/2026/wta-women/,Indoors
 /singapore-itf/2026/wta-women/,Indoors
 /singapore-wta/2026/wta-women/,Indoors
 /singapur-8-itf/2026/wta-women/,Indoors
@@ -756,6 +767,7 @@ tournament_slug,surface
 /targu-mures-challenger/2026/atp-men/,Clay
 /targu-mures/2026/wta-women/,Clay
 /tarvisio-itf/2026/wta-women/,Clay
+/tauranga-itf/2026/wta-women/,Hard
 /tauste-zaragoza-itf/2026/wta-women/,Hard
 /templeton-itf/2026/wta-women/,Hard
 /temuco-challenger/2026/atp-men/,Hard

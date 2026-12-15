@@ -941,7 +941,7 @@ date,tournament,tour,player1,player2,market,recommended_player,opponent,probabil
 2026-12-12,,utr-m,Jasza Szajrych,Bartosz Wojnar,castiga meciul,Jasza Szajrych,Bartosz Wojnar,0.834,0.805,1.13,over,8.5,,3401426.0,pending,,,,,
 2026-12-12,,utr-f,Mia Wainwright,Mia Chudejova,castiga meciul,Mia Chudejova,Mia Wainwright,0.833,0.805,1.63,over,8.5,,3401556.0,won,2:1,2026-12-13,2-6 6-3 14-12,22,won
 2026-12-12,,utr-m,Theodore Dean,Zoran Ludoski,castiga meciul,Theodore Dean,Zoran Ludoski,0.831,0.805,1.58,over,8.5,,3401310.0,won,2:0,2026-12-13,6-1 6-3,12,won
-2026-12-13,,utr-f,Olivia Quigley,Audrey Aulia,castiga meciul,Audrey Aulia,Olivia Quigley,0.938,0.8,1.007,over,8.5,,3401712.0,pending,,,,,
+2026-12-13,,utr-f,Olivia Quigley,Audrey Aulia,castiga meciul,Audrey Aulia,Olivia Quigley,0.938,0.8,1.007,over,8.5,,3401712.0,won,2:0,2026-12-15,6-1 6-4,12,won
 2026-12-13,,itf-f,Sarafina Olivia Hansen,Xiaochuan Nie,castiga meciul,Sarafina Olivia Hansen,Xiaochuan Nie,0.936,0.8,1.08,over,8.5,,3402256.0,won,2:1,2026-12-14,4-6 6-0 10-6,20,won
 2026-12-13,,itf-f,Rira Kosaka,Eloise Swarbrick,castiga meciul,Rira Kosaka,Eloise Swarbrick,0.934,0.8,1.05,over,8.5,,3401814.0,won,2:0,2026-12-14,6-2 6-2,12,won
 2026-12-13,,itf-f,Nana Onozawa,Su Jin Kim,castiga meciul,Nana Onozawa,Su Jin Kim,0.907,0.8,1.03,over,8.5,,3402258.0,won,2:1,2026-12-14,5-7 6-1 10-8,21,won
@@ -954,15 +954,53 @@ date,tournament,tour,player1,player2,market,recommended_player,opponent,probabil
 2026-12-13,,utr-f,Valeria Avdeeva,Mariia Hlahola,castiga meciul,Mariia Hlahola,Valeria Avdeeva,0.808,0.8,1.14,over,8.5,,3402296.0,won,2:1,2026-12-14,4-6 6-4 10-4,20,won
 2026-12-13,,itf-f,Liliya Piskun,Yuka Matsumoto,castiga meciul,Yuka Matsumoto,Liliya Piskun,0.803,0.8,1.08,over,8.5,,3402254.0,won,2:0,2026-12-14,6-1 6-1,12,won
 2026-12-14,,utr-f,Nina Zabrdac,Arina Gabriela Vasilescu,castiga meciul,Arina Gabriela Vasilescu,Nina Zabrdac,0.968,0.805,1.0,over,8.5,,3402906.0,pending,,,,,
-2026-12-14,,utr-f,Sara Gvozdenovic,Francesca Franchi,castiga meciul,Francesca Franchi,Sara Gvozdenovic,0.942,0.805,1.07,over,8.5,,3402908.0,pending,,,,,
+2026-12-14,,utr-f,Sara Gvozdenovic,Francesca Franchi,castiga meciul,Francesca Franchi,Sara Gvozdenovic,0.942,0.805,1.07,over,8.5,,3402908.0,won,2:0,2026-12-15,6-2 6-0,12,won
 2026-12-14,,utr-f,Veronica Miroshnichenko,Patsy Daughters,castiga meciul,Veronica Miroshnichenko,Patsy Daughters,0.937,0.805,1.0,over,8.5,,3403168.0,pending,,,,,
-2026-12-14,,challenger,Enzo Camargo Lima,Bruno Malacarne,castiga meciul,Enzo Camargo Lima,Bruno Malacarne,0.936,0.805,1.3,over,8.5,,3403086.0,pending,,,,,
-2026-12-14,,utr-f,Denise Hrdinkova,Anastasiya Kuparev,castiga meciul,Denise Hrdinkova,Anastasiya Kuparev,0.93,0.805,1.003,over,8.5,,3402900.0,pending,,,,,
-2026-12-14,,utr-f,Elizabeth Jurna,Elza Tomase,castiga meciul,Elza Tomase,Elizabeth Jurna,0.909,0.805,1.003,over,8.5,,3401868.0,pending,,,,,
-2026-12-14,,utr-f,Izabela Heinzova,Klara Veldman,castiga meciul,Klara Veldman,Izabela Heinzova,0.886,0.805,1.05,over,8.5,,3402910.0,pending,,,,,
-2026-12-14,,utr-m,Braden Hannig,Kanan Gasimov,castiga meciul,Kanan Gasimov,Braden Hannig,0.876,0.805,1.4,over,8.5,,3402872.0,pending,,,,,
-2026-12-14,,wta-125,Joanna Garland,Lucie Nguyen Tan,castiga meciul,Joanna Garland,Lucie Nguyen Tan,0.869,0.805,1.02,over,8.5,,3402388.0,pending,,,,,
-2026-12-14,,utr-f,Polina Leykina,Ela Plosnik,castiga meciul,Polina Leykina,Ela Plosnik,0.849,0.805,1.14,over,8.5,,3401864.0,pending,,,,,
-2026-12-14,,challenger,Sergio Luis Hernandez Ramirez,Lorenzo Sverzut Corsini,castiga meciul,Sergio Luis Hernandez Ramirez,Lorenzo Sverzut Corsini,0.829,0.805,1.04,over,8.5,,3403094.0,pending,,,,,
-2026-12-14,,utr-m,Taymur Muhammad,Vasco Leote Prata,castiga meciul,Vasco Leote Prata,Taymur Muhammad,0.824,0.805,1.28,over,8.5,,3401896.0,pending,,,,,
-2026-12-14,,utr-m,Ander Tarrio Ponte,Deni Zmak,castiga meciul,Deni Zmak,Ander Tarrio Ponte,0.816,0.805,1.06,over,8.5,,3401884.0,pending,,,,,
+2026-12-14,,challenger,Enzo Camargo Lima,Bruno Malacarne,castiga meciul,Enzo Camargo Lima,Bruno Malacarne,0.936,0.805,1.3,over,8.5,,3403086.0,lost,2:1,2026-12-15,6-3 5-7 0-6,11,won
+2026-12-14,,utr-f,Denise Hrdinkova,Anastasiya Kuparev,castiga meciul,Denise Hrdinkova,Anastasiya Kuparev,0.93,0.805,1.003,over,8.5,,3402900.0,won,2:0,2026-12-15,,,
+2026-12-14,,utr-f,Elizabeth Jurna,Elza Tomase,castiga meciul,Elza Tomase,Elizabeth Jurna,0.909,0.805,1.003,over,8.5,,3401868.0,won,2:0,2026-12-15,,,
+2026-12-14,,utr-f,Izabela Heinzova,Klara Veldman,castiga meciul,Klara Veldman,Izabela Heinzova,0.886,0.805,1.05,over,8.5,,3402910.0,won,2:0,2026-12-15,6-1 6-3,12,won
+2026-12-14,,utr-m,Braden Hannig,Kanan Gasimov,castiga meciul,Kanan Gasimov,Braden Hannig,0.876,0.805,1.4,over,8.5,,3402872.0,won,2:0,2026-12-15,6-3 6-1,12,won
+2026-12-14,,wta-125,Joanna Garland,Lucie Nguyen Tan,castiga meciul,Joanna Garland,Lucie Nguyen Tan,0.869,0.805,1.02,over,8.5,,3402388.0,won,2:0,2026-12-15,6-1 6-1,12,won
+2026-12-14,,utr-f,Polina Leykina,Ela Plosnik,castiga meciul,Polina Leykina,Ela Plosnik,0.849,0.805,1.14,over,8.5,,3401864.0,won,2:0,2026-12-15,6-1 6-3,12,won
+2026-12-14,,challenger,Sergio Luis Hernandez Ramirez,Lorenzo Sverzut Corsini,castiga meciul,Sergio Luis Hernandez Ramirez,Lorenzo Sverzut Corsini,0.829,0.805,1.04,over,8.5,,3403094.0,won,2:0,2026-12-15,6-3 6-3,12,won
+2026-12-14,,utr-m,Taymur Muhammad,Vasco Leote Prata,castiga meciul,Vasco Leote Prata,Taymur Muhammad,0.824,0.805,1.28,over,8.5,,3401896.0,lost,2:0,2026-12-15,4-6 2-6,6,lost
+2026-12-14,,utr-m,Ander Tarrio Ponte,Deni Zmak,castiga meciul,Deni Zmak,Ander Tarrio Ponte,0.816,0.805,1.06,over,8.5,,3401884.0,lost,2:0,2026-12-15,6-7 5-7,11,won
+2026-12-15,,utr-f,Nina Zabrdac,Ayaka Ozeki,castiga meciul,Ayaka Ozeki,Nina Zabrdac,0.958,0.805,1.03,over,8.5,,3403714.0,pending,,,,,
+2026-12-15,,utr-f,Arunkumar Lakshmi Prabha,Helena Muzinic,castiga meciul,Arunkumar Lakshmi Prabha,Helena Muzinic,0.953,0.805,1.28,over,8.5,,3403710.0,pending,,,,,
+2026-12-15,,utr-m,Tadeas Paroulek,Dominik Guzmicky,castiga meciul,Tadeas Paroulek,Dominik Guzmicky,0.916,0.805,1.01,over,8.5,,3403752.0,pending,,,,,
+2026-12-15,,itf-f,Emma Tran,Astra Sharma,castiga meciul,Astra Sharma,Emma Tran,0.912,0.805,1.0,over,8.5,,3403502.0,pending,,,,,
+2026-12-15,,utr-f,Sara Borkop,Leticia Romanova,castiga meciul,Leticia Romanova,Sara Borkop,0.91,0.805,1.39,over,8.5,,3404100.0,pending,,,,,
+2026-12-15,,itf-f,Manuela Maia Citolino,Alexandra Irina Anghel,castiga meciul,Alexandra Irina Anghel,Manuela Maia Citolino,0.905,0.805,1.008,over,8.5,,3403848.0,pending,,,,,
+2026-12-15,,itf-f,Ana Victoria Gobbi Monllau,Julia Cerqueira Carvalho Farias Lima,castiga meciul,Ana Victoria Gobbi Monllau,Julia Cerqueira Carvalho Farias Lima,0.904,0.805,1.05,over,8.5,,3404016.0,pending,,,,,
+2026-12-15,,itf-f,Ana Victoria Gobbi Monllau,Julia Cerqueira Carvalho Farias Lima,castiga meciul,Ana Victoria Gobbi Monllau,Julia Cerqueira Carvalho Farias Lima,0.904,0.805,1.007,over,8.5,,3404016.0,pending,,,,,
+2026-12-15,,itf-m,Yeongseok Jeong,Michael Dylan Jimenez,castiga meciul,Yeongseok Jeong,Michael Dylan Jimenez,0.899,0.805,1.06,over,8.5,,3403566.0,pending,,,,,
+2026-12-15,,itf-m,Nikola Jovic,Manuel Mazza,castiga meciul,Manuel Mazza,Nikola Jovic,0.898,0.805,1.02,over,8.5,,3403878.0,pending,,,,,
+2026-12-15,,challenger,Federico Zeballos,Lucas Andrade da Silva,castiga meciul,Lucas Andrade da Silva,Federico Zeballos,0.894,0.805,1.02,over,8.5,,3404126.0,pending,,,,,
+2026-12-15,,utr-f,Elza Tomase,Mirjana Jovanovic,castiga meciul,Elza Tomase,Mirjana Jovanovic,0.89,0.805,1.1,over,8.5,,3404106.0,pending,,,,,
+2026-12-15,,itf-f,Pavla Sviglerova,Marianna Argyrokastriti,castiga meciul,Marianna Argyrokastriti,Pavla Sviglerova,0.884,0.805,1.21,over,8.5,,3403964.0,pending,,,,,
+2026-12-15,,itf-f,Lucia Rodriguez,Karyna Fiadosik,castiga meciul,Lucia Rodriguez,Karyna Fiadosik,0.882,0.805,1.01,over,8.5,,3403862.0,pending,,,,,
+2026-12-15,,itf-f,Jia Jing Lu,Remika Ohashi,castiga meciul,Jia Jing Lu,Remika Ohashi,0.874,0.805,1.006,over,8.5,,3403470.0,pending,,,,,
+2026-12-15,,itf-m,Edouard Villoslada,Robin Bertrand,castiga meciul,Robin Bertrand,Edouard Villoslada,0.874,0.805,1.003,over,8.5,,3403906.0,pending,,,,,
+2026-12-15,,itf-f,Selima Bendhia,Maria Andrienko,castiga meciul,Maria Andrienko,Selima Bendhia,0.871,0.805,1.004,over,8.5,,3404026.0,pending,,,,,
+2026-12-15,,challenger,Victor Hugo Remondy Pagotto,Nicolas Kicker,castiga meciul,Nicolas Kicker,Victor Hugo Remondy Pagotto,0.866,0.805,1.06,over,8.5,,3402422.0,pending,,,,,
+2026-12-15,,challenger,Juan Sebastian Osorio,Boris Arias,castiga meciul,Juan Sebastian Osorio,Boris Arias,0.864,0.805,1.08,over,8.5,,3402844.0,pending,,,,,
+2026-12-15,,itf-f,Zayah Baker,I Wen Wan,castiga meciul,I Wen Wan,Zayah Baker,0.855,0.805,1.07,over,8.5,,3403478.0,pending,,,,,
+2026-12-15,,challenger,Hayato Matsuoka,Jesse Delaney,castiga meciul,Hayato Matsuoka,Jesse Delaney,0.853,0.805,1.03,over,8.5,,3403538.0,pending,,,,,
+2026-12-15,,itf-m,Filip Cristian Jianu,Cagan Efe Tufekci,castiga meciul,Filip Cristian Jianu,Cagan Efe Tufekci,0.845,0.805,1.006,over,8.5,,3403866.0,pending,,,,,
+2026-12-15,,itf-m,Elias Julian Werner,Jacob Bradshaw,castiga meciul,Jacob Bradshaw,Elias Julian Werner,0.842,0.805,1.005,over,8.5,,3403446.0,pending,,,,,
+2026-12-15,,itf-f,Mio Mushika,Naomi Mckenzie,castiga meciul,Mio Mushika,Naomi Mckenzie,0.841,0.805,1.33,over,8.5,,3403504.0,pending,,,,,
+2026-12-15,,itf-m,Maximilian Marterer,Nathan Anthony Barki,castiga meciul,Maximilian Marterer,Nathan Anthony Barki,0.84,0.805,1.02,over,8.5,,3403564.0,pending,,,,,
+2026-12-15,,itf-f,Kamonwan Yodpetch,Sevil Yuldasheva,castiga meciul,Kamonwan Yodpetch,Sevil Yuldasheva,0.84,0.805,1.04,over,8.5,,3403620.0,pending,,,,,
+2026-12-15,,utr-m,Cooper Samuel Dillon,Milos Mikovic,castiga meciul,Milos Mikovic,Cooper Samuel Dillon,0.839,0.805,1.03,over,8.5,,3403698.0,pending,,,,,
+2026-12-15,,itf-m,Kasra Rahmani,Andrei Radu,castiga meciul,Kasra Rahmani,Andrei Radu,0.837,0.805,1.006,over,8.5,,3403902.0,pending,,,,,
+2026-12-15,,challenger,Keshav Chopra,Luis Carlos Alvarez Valdes,castiga meciul,Luis Carlos Alvarez Valdes,Keshav Chopra,0.835,0.805,1.04,over,8.5,,3402852.0,pending,,,,,
+2026-12-15,,challenger,Nicolas Hollender,Lorenzo Claverie,castiga meciul,Lorenzo Claverie,Nicolas Hollender,0.829,0.805,1.06,over,8.5,,3404124.0,pending,,,,,
+2026-12-15,,wta-125,Greet Minnen,Gina Feistel,castiga meciul,Greet Minnen,Gina Feistel,0.828,0.805,1.07,over,8.5,,3402396.0,pending,,,,,
+2026-12-15,,itf-f,Leticia Garcia Vidal,Giovana Delatorre Barbosa,castiga meciul,Leticia Garcia Vidal,Giovana Delatorre Barbosa,0.825,0.805,1.35,over,8.5,,3404014.0,pending,,,,,
+2026-12-15,,challenger,Valerio Aboian,Ryan Dickerson,castiga meciul,Valerio Aboian,Ryan Dickerson,0.818,0.805,1.1,over,8.5,,3402838.0,pending,,,,,
+2026-12-15,,utr-m,Sergio Ingles Garre,Karim AL-Amin,castiga meciul,Karim AL-Amin,Sergio Ingles Garre,0.812,0.805,1.16,over,8.5,,3404086.0,pending,,,,,
+2026-12-15,,challenger,Santiago Lora,Adhithya Ganesan,castiga meciul,Adhithya Ganesan,Santiago Lora,0.81,0.805,1.13,over,8.5,,3404122.0,pending,,,,,
+2026-12-15,,itf-f,Ustiniya Lekomtseva,Ilay Yoruk,castiga meciul,Ilay Yoruk,Ustiniya Lekomtseva,0.809,0.805,1.07,over,8.5,,3403976.0,pending,,,,,
+2026-12-15,,utr-f,Francesca Franchi,Aleksandra Mateva,castiga meciul,Francesca Franchi,Aleksandra Mateva,0.808,0.805,1.05,over,8.5,,3403782.0,pending,,,,,
+2026-12-15,,challenger,Vladyslav Orlov,Fermin Tenti,castiga meciul,Vladyslav Orlov,Fermin Tenti,0.807,0.805,1.14,over,8.5,,3402420.0,pending,,,,,

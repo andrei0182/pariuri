@@ -935,10 +935,10 @@ date,tournament,tour,player1,player2,market,recommended_player,opponent,probabil
 2026-12-10,,itf-f,Karla Popovic,Anna Dvorackova,castiga meciul,Karla Popovic,Anna Dvorackova,0.808,0.805,1.09,over,8.5,,3400348.0,lost,2:0,2026-12-11,4-6 3-6,7,lost
 2026-12-10,,itf-f,Bruna Melato,Julia Konishi Camargo Silva,castiga meciul,Julia Konishi Camargo Silva,Bruna Melato,0.807,0.805,1.05,over,8.5,,3400660.0,won,2:0,2026-12-12,6-4 6-1,12,won
 2026-12-12,,utr-m,Deney Wassermann,Szymon Malecki,castiga meciul,Deney Wassermann,Szymon Malecki,0.892,0.805,1.006,over,8.5,,3401422.0,won,2:0,2026-12-14,7-6 6-3,13,won
-2026-12-12,,utr-f,Maria Oliver Sanchez,Aurora Urso,castiga meciul,Maria Oliver Sanchez,Aurora Urso,0.878,0.805,1.007,over,8.5,,3401554.0,pending,,,,,
-2026-12-12,,utr-m,Lautaro A.Corthey,David Kovarik,castiga meciul,David Kovarik,Lautaro A.Corthey,0.866,0.805,1.11,over,8.5,,3401582.0,pending,,,,,
+2026-12-12,,utr-f,Maria Oliver Sanchez,Aurora Urso,castiga meciul,Maria Oliver Sanchez,Aurora Urso,0.878,0.805,1.007,over,8.5,,3401554.0,void,,2026-12-18,,,void
+2026-12-12,,utr-m,Lautaro A.Corthey,David Kovarik,castiga meciul,David Kovarik,Lautaro A.Corthey,0.866,0.805,1.11,over,8.5,,3401582.0,void,,2026-12-18,,,void
 2026-12-12,,itf-f,Lamis Alhussein Abdel Aziz,Connie Ma,castiga meciul,Connie Ma,Lamis Alhussein Abdel Aziz,0.858,0.805,1.04,over,8.5,,3401390.0,won,2:0,2026-12-13,6-3 6-3,12,won
-2026-12-12,,utr-m,Jasza Szajrych,Bartosz Wojnar,castiga meciul,Jasza Szajrych,Bartosz Wojnar,0.834,0.805,1.13,over,8.5,,3401426.0,pending,,,,,
+2026-12-12,,utr-m,Jasza Szajrych,Bartosz Wojnar,castiga meciul,Jasza Szajrych,Bartosz Wojnar,0.834,0.805,1.13,over,8.5,,3401426.0,void,,2026-12-18,,,void
 2026-12-12,,utr-f,Mia Wainwright,Mia Chudejova,castiga meciul,Mia Chudejova,Mia Wainwright,0.833,0.805,1.63,over,8.5,,3401556.0,won,2:1,2026-12-13,2-6 6-3 14-12,22,won
 2026-12-12,,utr-m,Theodore Dean,Zoran Ludoski,castiga meciul,Theodore Dean,Zoran Ludoski,0.831,0.805,1.58,over,8.5,,3401310.0,won,2:0,2026-12-13,6-1 6-3,12,won
 2026-12-13,,utr-f,Olivia Quigley,Audrey Aulia,castiga meciul,Audrey Aulia,Olivia Quigley,0.938,0.8,1.007,over,8.5,,3401712.0,won,2:0,2026-12-15,6-1 6-4,12,won

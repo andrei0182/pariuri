@@ -2180,11 +2180,11 @@ date,tournament,player1,player2,recommended_player,opponent,dog_odds,level,games
 2026-12-15,,Hayato Matsuoka,Jesse Delaney,Jesse Delaney,Hayato Matsuoka,8.0,Challenger/125,4.5,1.35,0.549,0.741,-0.258,25,0.8,False,3403538.0,lost,2:0,2026-12-16,1-6 2-6,3,lost
 2026-12-15,,Hayato Matsuoka,Jesse Delaney,Jesse Delaney,Hayato Matsuoka,8.0,Challenger/125,5.5,1.62,0.433,0.617,-0.298,25,0.8,False,3403538.0,lost,2:0,2026-12-16,1-6 2-6,3,lost
 2026-12-15,,Ivan Marrero Curbelo,Buvaysar Gadamauri,Ivan Marrero Curbelo,Buvaysar Gadamauri,4.9,Challenger/125,5.5,1.32,0.715,0.758,-0.056,16,0.938,True,3402084.0,lost,2:0,2026-12-16,2-6 5-7,7,won
-2026-12-15,,Oriol Roca Batalla,Nicolas Oliveira,Nicolas Oliveira,Oriol Roca Batalla,4.85,Challenger/125,5.5,1.41,0.715,0.709,0.008,10,1.0,True,3402408.0,pending,,,,,
+2026-12-15,,Oriol Roca Batalla,Nicolas Oliveira,Nicolas Oliveira,Oriol Roca Batalla,4.85,Challenger/125,5.5,1.41,0.715,0.709,0.008,10,1.0,True,3402408.0,void,,2026-12-21,,,void
 2026-12-15,,Carlos Eduardo Lino,Alvaro Guillen Meza,Carlos Eduardo Lino,Alvaro Guillen Meza,12.0,Challenger/125,3.5,1.3,0.685,0.769,-0.11,5,1.0,False,3402412.0,lost,2:0,2026-12-16,0-6 2-6,2,lost
 2026-12-15,,Carlos Eduardo Lino,Alvaro Guillen Meza,Carlos Eduardo Lino,Alvaro Guillen Meza,12.0,Challenger/125,4.5,1.63,0.549,0.613,-0.104,5,1.0,False,3402412.0,lost,2:0,2026-12-16,0-6 2-6,2,lost
 2026-12-15,,Carlos Eduardo Lino,Alvaro Guillen Meza,Carlos Eduardo Lino,Alvaro Guillen Meza,12.0,Challenger/125,5.5,1.97,0.433,0.508,-0.146,5,1.0,False,3402412.0,lost,2:0,2026-12-16,0-6 2-6,2,lost
-2026-12-15,,Gonzalo Villanueva,Nicolas Zanellato,Nicolas Zanellato,Gonzalo Villanueva,4.65,Challenger/125,5.5,1.31,0.715,0.763,-0.063,22,0.864,True,3402424.0,pending,,,,,
+2026-12-15,,Gonzalo Villanueva,Nicolas Zanellato,Nicolas Zanellato,Gonzalo Villanueva,4.65,Challenger/125,5.5,1.31,0.715,0.763,-0.063,22,0.864,True,3402424.0,void,,2026-12-21,,,void
 2026-12-15,,Vladyslav Orlov,Fermin Tenti,Fermin Tenti,Vladyslav Orlov,4.7,Challenger/125,5.5,1.43,0.697,0.699,-0.003,23,0.652,False,3402420.0,lost,2:0,2026-12-16,1-6 0-6,1,lost
 2026-12-15,,Victor Hugo Remondy Pagotto,Nicolas Kicker,Victor Hugo Remondy Pagotto,Nicolas Kicker,6.5,Challenger/125,4.5,1.32,0.743,0.758,-0.019,24,0.833,False,3402422.0,lost,2:0,2026-12-16,3-6 2-6,5,won
 2026-12-15,,Victor Hugo Remondy Pagotto,Nicolas Kicker,Victor Hugo Remondy Pagotto,Nicolas Kicker,6.5,Challenger/125,5.5,1.55,0.642,0.645,-0.005,24,0.833,False,3402422.0,lost,2:0,2026-12-16,3-6 2-6,5,lost
@@ -2200,18 +2200,18 @@ date,tournament,player1,player2,recommended_player,opponent,dog_odds,level,games
 2026-12-15,,Greet Minnen,Gina Feistel,Gina Feistel,Greet Minnen,6.4,Challenger/125,4.5,1.38,0.811,0.725,0.119,18,0.889,True,3402396.0,lost,2:0,2026-12-16,1-6 4-6,5,won
 2026-12-15,,Greet Minnen,Gina Feistel,Gina Feistel,Greet Minnen,6.4,Challenger/125,5.5,1.65,0.715,0.606,0.18,18,0.889,True,3402396.0,lost,2:0,2026-12-16,1-6 4-6,5,lost
 2026-12-15,,Ekaterina Alexandrova,Weronika Falkowska,Weronika Falkowska,Ekaterina Alexandrova,5.6,Challenger/125,5.5,1.45,0.715,0.69,0.037,22,1.0,True,3402376.0,lost,2:0,2026-12-16,3-6 3-6,6,won
-2026-12-15,,Kai Milburn,Jack Loutit,Kai Milburn,Jack Loutit,5.35,ITF,5.5,1.5,0.535,0.667,-0.197,2,1.0,False,3403426.0,pending,,,,,
+2026-12-15,,Kai Milburn,Jack Loutit,Kai Milburn,Jack Loutit,5.35,ITF,5.5,1.5,0.535,0.667,-0.197,2,1.0,False,3403426.0,void,,2026-12-21,,,void
 2026-12-15,,Elias Julian Werner,Jacob Bradshaw,Elias Julian Werner,Jacob Bradshaw,10.0,ITF,4.5,1.57,0.469,0.637,-0.264,12,0.833,False,3403446.0,lost,2:0,2026-12-16,,,
 2026-12-15,,Elias Julian Werner,Jacob Bradshaw,Elias Julian Werner,Jacob Bradshaw,10.0,ITF,5.5,1.85,0.354,0.541,-0.344,12,0.833,False,3403446.0,lost,2:0,2026-12-16,,,
-2026-12-15,,Ignacio Becerra Otarola,Bastian Malla,Ignacio Becerra Otarola,Bastian Malla,7.4,ITF,4.5,1.44,0.469,0.694,-0.325,0,,False,,no_data,,2026-12-16,,,
-2026-12-15,,Ignacio Becerra Otarola,Bastian Malla,Ignacio Becerra Otarola,Bastian Malla,7.4,ITF,5.5,1.8,0.354,0.556,-0.362,0,,False,,no_data,,2026-12-16,,,
+2026-12-15,,Ignacio Becerra Otarola,Bastian Malla,Ignacio Becerra Otarola,Bastian Malla,7.4,ITF,4.5,1.44,0.469,0.694,-0.325,0,,False,,void,,2026-12-21,,,void
+2026-12-15,,Ignacio Becerra Otarola,Bastian Malla,Ignacio Becerra Otarola,Bastian Malla,7.4,ITF,5.5,1.8,0.354,0.556,-0.362,0,,False,,void,,2026-12-21,,,void
 2026-12-15,,Matilde Paoletti,Sara Husar,Sara Husar,Matilde Paoletti,13.0,ITF,3.5,1.47,0.604,0.68,-0.112,15,0.667,False,3404022.0,lost,2:0,2026-12-16,0-6 0-6,0,lost
 2026-12-15,,Matilde Paoletti,Sara Husar,Sara Husar,Matilde Paoletti,13.0,ITF,4.5,1.8,0.469,0.556,-0.157,15,0.667,False,3404022.0,lost,2:0,2026-12-16,0-6 0-6,0,lost
 2026-12-15,,Matilde Paoletti,Sara Husar,Sara Husar,Matilde Paoletti,13.0,ITF,5.5,2.35,0.354,0.426,-0.167,15,0.667,False,3404022.0,lost,2:0,2026-12-16,0-6 0-6,0,lost
 2026-12-15,,Una Misic,Kayo Nishimura,Una Misic,Kayo Nishimura,20.0,ITF,2.5,1.36,0.741,0.735,0.008,1,1.0,False,3403472.0,lost,2:0,2026-12-16,,,
 2026-12-15,,Una Misic,Kayo Nishimura,Una Misic,Kayo Nishimura,20.0,ITF,3.5,1.76,0.604,0.568,0.064,1,1.0,False,3403472.0,lost,2:0,2026-12-16,,,
 2026-12-15,,Una Misic,Kayo Nishimura,Una Misic,Kayo Nishimura,20.0,ITF,4.5,2.35,0.469,0.426,0.101,1,1.0,False,3403472.0,lost,2:0,2026-12-16,,,
-2026-12-15,,Mika Buchnik,Ashley Lahey,Mika Buchnik,Ashley Lahey,5.25,ITF,5.5,1.55,0.535,0.645,-0.17,12,0.833,False,3403466.0,pending,,,,,
+2026-12-15,,Mika Buchnik,Ashley Lahey,Mika Buchnik,Ashley Lahey,5.25,ITF,5.5,1.55,0.535,0.645,-0.17,12,0.833,False,3403466.0,void,,2026-12-21,,,void
 2026-12-15,,Emma Tran,Astra Sharma,Emma Tran,Astra Sharma,18.0,ITF,3.5,1.59,0.604,0.629,-0.039,10,0.9,False,3403502.0,lost,2:0,2026-12-16,1-6 1-6,2,lost
 2026-12-15,,Emma Tran,Astra Sharma,Emma Tran,Astra Sharma,18.0,ITF,4.5,2.07,0.469,0.483,-0.03,10,0.9,False,3403502.0,lost,2:0,2026-12-16,1-6 1-6,2,lost
 2026-12-15,,Emma Tran,Astra Sharma,Emma Tran,Astra Sharma,18.0,ITF,5.5,2.72,0.354,0.368,-0.036,10,0.9,False,3403502.0,lost,2:0,2026-12-16,1-6 1-6,2,lost
@@ -2323,6 +2323,6 @@ date,tournament,player1,player2,recommended_player,opponent,dog_odds,level,games
 2026-12-18,,Yelizaveta Trush,Katerina Mandelikova,Yelizaveta Trush,Katerina Mandelikova,4.65,ITF,5.5,1.49,0.631,0.671,-0.059,0,,False,,no_data,,2026-12-19,,,
 2026-12-19,,Filip Cristian Jianu,Gabriele Maria Noce,Gabriele Maria Noce,Filip Cristian Jianu,5.55,ITF,5.5,1.5,0.535,0.667,-0.197,0,,False,,no_data,,2026-12-20,,,
 2026-12-19,,Francisco Jose Gay,Bastian Malla,Francisco Jose Gay,Bastian Malla,6.1,ITF,5.5,1.67,0.535,0.599,-0.106,0,,False,,no_data,,2026-12-20,,,
-2026-12-20,,Nikola Breckova,Diana Marcinkevica,Diana Marcinkevica,Nikola Breckova,6.4,ITF,4.5,1.42,0.652,0.704,-0.074,0,,False,,pending,,,,,
-2026-12-20,,Nikola Breckova,Diana Marcinkevica,Diana Marcinkevica,Nikola Breckova,6.4,ITF,5.5,1.68,0.535,0.595,-0.101,0,,False,,pending,,,,,
-2026-12-20,,Nikola Daubnerova,Ingrid Vojcinakova,Ingrid Vojcinakova,Nikola Daubnerova,4.6,ITF,5.5,1.48,0.631,0.676,-0.066,0,,False,,pending,,,,,
+2026-12-20,,Nikola Breckova,Diana Marcinkevica,Diana Marcinkevica,Nikola Breckova,6.4,ITF,4.5,1.42,0.652,0.704,-0.074,0,,False,,no_data,,2026-12-21,,,
+2026-12-20,,Nikola Breckova,Diana Marcinkevica,Diana Marcinkevica,Nikola Breckova,6.4,ITF,5.5,1.68,0.535,0.595,-0.101,0,,False,,no_data,,2026-12-21,,,
+2026-12-20,,Nikola Daubnerova,Ingrid Vojcinakova,Ingrid Vojcinakova,Nikola Daubnerova,4.6,ITF,5.5,1.48,0.631,0.676,-0.066,0,,False,,no_data,,2026-12-21,,,

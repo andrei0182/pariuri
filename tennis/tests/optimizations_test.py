@@ -59,12 +59,12 @@ class StaleVoidTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "log.csv"
             pd.DataFrame(rows).to_csv(path, index=False)
-            with mock.patch.object(check_results.tennisexplorer, "fetch_and_parse_match", return_value=None):
+            with mock.patch.object(check_results, "_finished_on", return_value=[]):
                 check_results.check_log(path, columns)
             return pd.read_csv(path, dtype=str)
 
     def test_old_pending_becomes_void_recent_stays(self):
-        old = (dt.date.today() - dt.timedelta(days=6)).isoformat()
+        old = (dt.date.today() - dt.timedelta(days=check_results.VOID_AFTER_DAYS + 1)).isoformat()
         recent = (dt.date.today() - dt.timedelta(days=2)).isoformat()
         base = {c: "" for c in check_results.LOG_COLUMNS}
         out = self._run([
@@ -75,7 +75,7 @@ class StaleVoidTests(unittest.TestCase):
         self.assertEqual(out.iloc[0]["games_result"], "void")
 
     def test_underdog_no_data_rows_are_voided(self):
-        old = (dt.date.today() - dt.timedelta(days=10)).isoformat()
+        old = (dt.date.today() - dt.timedelta(days=check_results.VOID_AFTER_DAYS + 1)).isoformat()
         base = {c: "" for c in underdog.LOG_COLUMNS}
         out = self._run([base | {"date": old, "recommended_player": "X Y", "result": "no_data"}],
                         underdog.LOG_COLUMNS)

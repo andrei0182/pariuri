@@ -1,6 +1,19 @@
-"""Analiza meciuri de tenis: combina cotele Superbet cu statisticile de pe
-TennisExplorer (rank, forma recenta, comparatie suprafata) intr-o estimare
-compusa a sanselor de castig, comparata cu ce implica cota Superbet.
+"""Analiza meciuri de tenis: combina cotele Superbet cu statisticile din
+istoricul nostru (Elo, forma recenta, comparatie suprafata, H2H) intr-o
+estimare compusa a sanselor de castig, comparata cu ce implica cota Superbet.
+
+SURSE (din 21.12.2026): TennisExplorer s-a inchis in decembrie 2026 (orice URL
+face redirect spre flashscore.com; rularile din 16.12 incolo gaseau "0 meciuri"
+fara nicio eroare). Acum:
+- programul zilei, suprafata si cota medie a pietei vin de pe BetExplorer
+  (tenis_scraper/betexplorer.py);
+- forma, H2H si recordul pe suprafete se calculeaza din data/results.csv.gz
+  (tenis_scraper/localdetail.py), completat zilnic de history.py;
+- rank-ul TennisExplorer nu mai exista: in locul lui intra probabilitatea Elo
+  (elo.py), calculata din acelasi istoric, cu aceeasi pondere.
+Coloanele cu "TennisExplorer" in nume au ramas asa, ca fisierele vechi si
+log-urile sa se citeasca la fel; acum tin slug-ul de jucator din istoric si
+id-ul de meci BetExplorer ("be:...").
 
 Estimarea compusa NU e un model predictiv validat statistic - e o medie
 simpla intre probabilitatea implicita din rank (1/sqrt(rank) normalizat
@@ -41,7 +54,11 @@ import pandas as pd
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
-from tenis_scraper import events, tennisexplorer, tournaments
+import elo
+import history
+from tenis_scraper import betexplorer, events, tennisexplorer, tournaments
+from tenis_scraper.localdetail import LocalHistory
+from tenis_scraper.names import PlayerIndex
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 logger = logging.getLogger(__name__)
@@ -449,16 +466,42 @@ def _to_float(value) -> float | None:
         return None
 
 
-def _fetch_schedule_cached(te_type: str, date: dt.date, cache: dict) -> list[tennisexplorer.ScheduledMatch]:
-    """Mai multe tur-uri Superbet (ex. challenger, itf-m, utr-m) mapeaza pe
-    acelasi te_type ("atp-single") - evitam fetch-uri repetate ale aceleiasi
-    pagini in cadrul aceleiasi rulari."""
-    if te_type not in cache:
-        schedule = tennisexplorer.fetch_daily_schedule(te_type, date)
-        schedule += tennisexplorer.fetch_daily_schedule(te_type, date + dt.timedelta(days=1))
-        schedule = [m for m in schedule if "/" not in m.player1 and "/" not in m.player2]
-        cache[te_type] = schedule
-    return cache[te_type]
+def _be_schedule(date: dt.date) -> tuple[list[tennisexplorer.ScheduledMatch], dict[str, betexplorer.BEMatch]]:
+    """Programul BetExplorer (ziua + ziua urmatoare, ca meciurile Superbet de
+    noapte sa nu se piarda) in formatul pe care il astepta find_scheduled_match,
+    plus meciurile BetExplorer dupa id (pentru suprafata). Cotele medii sunt
+    salvate si in data/market_odds.csv, pentru istoric (history.py)."""
+    matches = betexplorer.fetch_schedule(date)
+    schedule = [
+        tennisexplorer.ScheduledMatch(
+            tournament=m.tournament, time_text=m.when.strftime("%H:%M"), player1=m.home, player2=m.away,
+            match_id=m.match_id,
+            odds_home=str(m.odds_home) if m.odds_home else None,
+            odds_away=str(m.odds_away) if m.odds_away else None,
+        )
+        for m in matches
+    ]
+    history.save_market_odds([
+        {"date": m.when.date().isoformat(), "match_id": f"be:{m.match_id}", "home": m.home, "away": m.away,
+         "odds_home": m.odds_home, "odds_away": m.odds_away}
+        for m in matches if m.odds_home and m.odds_away
+    ])
+    return schedule, {m.match_id: m for m in matches}
+
+
+def _load_history() -> tuple[LocalHistory, PlayerIndex, elo.EloBook]:
+    matches = elo.load_matches()
+    book, _ = elo.run(matches, eval_from="9999")
+    return LocalHistory.from_matches(matches), PlayerIndex.from_results(matches), book
+
+
+def _elo_probability(book: elo.EloBook, slug1: str, slug2: str, surface: str) -> float | None:
+    """Inlocuitorul probabilitatii din rank: Elo combinat (general + suprafata).
+    None daca macar unul dintre jucatori nu are niciun meci in istoric (Elo de
+    start, 1500, ar parea un semnal real)."""
+    if not book.n_overall.get(slug1) or not book.n_overall.get(slug2):
+        return None
+    return book.predict(slug1, slug2, surface)["blend"]
 
 
 def build_report(
@@ -468,7 +511,10 @@ def build_report(
     extended_odds: bool = False,
 ) -> pd.DataFrame:
     rows: list[dict] = []
-    schedule_cache: dict[str, list[tennisexplorer.ScheduledMatch]] = {}
+    schedule, be_by_id = _be_schedule(date)
+    logger.info("BetExplorer: %d meciuri de simplu in program (ziua + ziua urmatoare)", len(schedule))
+    local, players, book = _load_history()
+    sb_total = 0
 
     for tour in tours:
         tour_ids = tournaments.all_tennis_tournament_ids(tours=(tour,))
@@ -484,19 +530,8 @@ def build_report(
         sb_matches = [m for m in sb_matches if "/" not in m.player1 and "/" not in m.player2]
         logger.info("Tur %s: %d meciuri simplu Superbet cu cote gasite pentru %s", tour, len(sb_matches), date)
 
-        te_type = tennisexplorer.TOUR_TYPE_MAP.get(tour)
-        if te_type is None:
-            logger.warning("Tur %s: nu are mapping catre TennisExplorer, sarim peste stats", tour)
-            schedule = []
-        else:
-            # CONFIRMAT (2026-09-16): meciurile Superbet din ultimele ore UTC
-            # ale zilei (ex. 23:00) pot cadea deja pe "ziua urmatoare" in
-            # calendarul local (CET/CEST) al TennisExplorer - luam si ziua+1
-            # ca sa nu pierdem acele meciuri. Nu am vazut nevoie de ziua-1
-            # (orele foarte devreme UTC raman pe aceeasi zi locala TE, fiind
-            # inaintea UTC, nu in urma).
-            schedule = _fetch_schedule_cached(te_type, date, schedule_cache)
-            logger.info("Tur %s: %d meciuri simplu gasite in programul TennisExplorer (te_type=%s, ziua + ziua urmatoare)", tour, len(schedule), te_type)
+        sb_total += len(sb_matches)
+        tour_type = tennisexplorer.TOUR_TYPE_MAP.get(tour, "")
 
         for sb_match in sb_matches:
             row = {
@@ -593,89 +628,82 @@ def build_report(
 
             match_found = tennisexplorer.find_scheduled_match(sb_match.player1, sb_match.player2, schedule)
             scheduled, swapped = match_found if match_found is not None else (None, False)
+            surface = ""
+            name1, name2 = players.short_from_full(sb_match.player1), players.short_from_full(sb_match.player2)
             if scheduled is not None:
-                # cota medie a pietei (TennisExplorer, mai multe case) - in ordinea Superbet
+                # cota medie a pietei (BetExplorer) - in ordinea Superbet
                 te_odds = [_to_float(scheduled.odds_home), _to_float(scheduled.odds_away)]
                 row["te_odds_1"], row["te_odds_2"] = te_odds[::-1] if swapped else te_odds
-            if scheduled is not None and scheduled.match_id is not None:
-                row["te_match_id"] = scheduled.match_id
-                time.sleep(te_delay)  # nu bombarda serverul TennisExplorer
-                detail = tennisexplorer.fetch_and_parse_match(scheduled.match_id)
-                if detail is not None:
-                    if swapped:
-                        # TennisExplorer avea player1/player2 in ordine inversa
-                        # fata de Superbet (vezi nota din find_scheduled_match) -
-                        # interschimbam TOATE datele din detail inainte sa le
-                        # folosim, altfel rank/forma/rating ajung atribuite
-                        # jucatorului gresit si recomandarea poate iesi inversata.
-                        detail.player1, detail.player2 = detail.player2, detail.player1
-                        detail.player1_recent, detail.player2_recent = (
-                            detail.player2_recent, detail.player1_recent,
-                        )
-                        detail.surface_balance = {
-                            surface: (v2, v1) for surface, (v1, v2) in detail.surface_balance.items()
-                        }
-                    row["p1_slug"] = detail.player1.slug
-                    row["p2_slug"] = detail.player2.slug
-                    row["p1_ranking"] = detail.player1.ranking
-                    row["p2_ranking"] = detail.player2.ranking
-                    row["surface_comparison"] = _surface_summary(detail.surface_balance)
-                    row["p1_form_summary"] = tennisexplorer.summarize_form(detail.player1_recent)
-                    row["p2_form_summary"] = tennisexplorer.summarize_form(detail.player2_recent)
-                    row["p1_recent_form"] = _recent_summary(detail.player1_recent)
-                    row["p2_recent_form"] = _recent_summary(detail.player2_recent)
-                    row["h2h"] = (
-                        "Exista istoric H2H (detalii de verificat manual pe match_url)"
-                        if detail.h2h_exists else "Fara istoric H2H"
-                    )
+                row["te_match_id"] = f"be:{scheduled.match_id}"
+                # numele BetExplorer sunt in formatul istoricului ("Nume I.")
+                name1, name2 = (scheduled.player2, scheduled.player1) if swapped else (scheduled.player1, scheduled.player2)
+                surface = be_by_id[scheduled.match_id].surface
+            slug1, slug2 = players.find(name1, tour_type), players.find(name2, tour_type)
+            if slug1 is None and slug2 is None:
+                logger.info("Fara istoric pentru niciun jucator: %s vs %s", sb_match.player1, sb_match.player2)
+            slug1 = slug1 or history.names.synthetic_slug(name1)
+            slug2 = slug2 or history.names.synthetic_slug(name2)
+            detail = local.detail(slug1, name1, slug2, name2, surface, date)
+            row["p1_slug"] = detail.player1.slug
+            row["p2_slug"] = detail.player2.slug
+            row["surface_comparison"] = _surface_summary(detail.surface_balance)
+            row["p1_form_summary"] = tennisexplorer.summarize_form(detail.player1_recent)
+            row["p2_form_summary"] = tennisexplorer.summarize_form(detail.player2_recent)
+            row["p1_recent_form"] = _recent_summary(detail.player1_recent)
+            row["p2_recent_form"] = _recent_summary(detail.player2_recent)
+            row["h2h"] = "Exista istoric H2H" if detail.h2h_exists else "Fara istoric H2H"
 
-                    rank1, rank2 = _parse_rank(detail.player1.ranking), _parse_rank(detail.player2.ranking)
-                    w1, l1 = _weighted_form(detail.player1_recent)
-                    w2, l2 = _weighted_form(detail.player2_recent)
+            w1, l1 = _weighted_form(detail.player1_recent)
+            w2, l2 = _weighted_form(detail.player2_recent)
 
-                    rank_p1 = _rank_probability(rank1, rank2)
-                    form_p1 = _form_probability(w1, l1, w2, l2)
-                    rating_p1, rating_confidence = _surface_rating_probability(detail.surface_balance, detail.surface)
-                    h2h_p1, h2h_weight = _h2h_probability(
-                        detail.h2h_matches, detail.player1.name, detail.surface, date.year,
-                        exclude_match_id=scheduled.match_id,
-                    )
-                    composite_p1 = _composite_estimate(
-                        rank_p1, form_p1, rating_p1, rating_confidence, h2h_p1, h2h_weight,
-                    )
-                    row["rating_confidence"] = round(rating_confidence, 2)
-                    row["surface"] = detail.surface
-                    if h2h_p1 is not None:
-                        row["h2h"] = _h2h_summary(detail.h2h_matches, scheduled.match_id)
+            # in locul rank-ului TennisExplorer (vezi docstring-ul modulului)
+            rank_p1 = _elo_probability(book, slug1, slug2, detail.surface)
+            form_p1 = _form_probability(w1, l1, w2, l2)
+            rating_p1, rating_confidence = _surface_rating_probability(detail.surface_balance, detail.surface)
+            h2h_p1, h2h_weight = _h2h_probability(
+                detail.h2h_matches, detail.player1.name, detail.surface, date.year,
+                exclude_match_id=None,
+            )
+            composite_p1 = _composite_estimate(
+                rank_p1, form_p1, rating_p1, rating_confidence, h2h_p1, h2h_weight,
+            )
+            row["rating_confidence"] = round(rating_confidence, 2)
+            row["surface"] = detail.surface
+            if h2h_p1 is not None:
+                row["h2h"] = _h2h_summary(detail.h2h_matches, None)
 
-                    if composite_p1 is not None:
-                        # Ajustare oboseala - scade din estimarea jucatorului
-                        # mai obosit (mai multe meciuri in ultimele 3 zile),
-                        # NU intra in media ponderata cu rank/forma/rating
-                        # fiindca nu e o probabilitate proprie, ci un discount
-                        # aplicat DUPA. Vezi nota de la _FATIGUE_PENALTY_TABLE_PP.
-                        n1_last3d = _matches_played_within(detail.player1_recent, date)
-                        n2_last3d = _matches_played_within(detail.player2_recent, date)
-                        fatigue_adj_pp = _fatigue_penalty_pp(n2_last3d) - _fatigue_penalty_pp(n1_last3d)
-                        composite_p1 = min(max(composite_p1 + fatigue_adj_pp / 100, 0.0), 1.0)
-                        row["p1_matches_last_3d"] = n1_last3d
-                        row["p2_matches_last_3d"] = n2_last3d
-                        row["fatigue_adj_pp"] = round(fatigue_adj_pp, 1)
+            if composite_p1 is not None:
+                # Ajustare oboseala - scade din estimarea jucatorului
+                # mai obosit (mai multe meciuri in ultimele 3 zile),
+                # NU intra in media ponderata cu rank/forma/rating
+                # fiindca nu e o probabilitate proprie, ci un discount
+                # aplicat DUPA. Vezi nota de la _FATIGUE_PENALTY_TABLE_PP.
+                n1_last3d = _matches_played_within(detail.player1_recent, date)
+                n2_last3d = _matches_played_within(detail.player2_recent, date)
+                fatigue_adj_pp = _fatigue_penalty_pp(n2_last3d) - _fatigue_penalty_pp(n1_last3d)
+                composite_p1 = min(max(composite_p1 + fatigue_adj_pp / 100, 0.0), 1.0)
+                row["p1_matches_last_3d"] = n1_last3d
+                row["p2_matches_last_3d"] = n2_last3d
+                row["fatigue_adj_pp"] = round(fatigue_adj_pp, 1)
 
-                        row["composite_prob_1"] = round(composite_p1 * 100, 1)
-                        row["composite_prob_2"] = round((1 - composite_p1) * 100, 1)
-                        row["signal"] = _signal_label(composite_p1, implied_p1)
+                row["composite_prob_1"] = round(composite_p1 * 100, 1)
+                row["composite_prob_2"] = round((1 - composite_p1) * 100, 1)
+                row["signal"] = _signal_label(composite_p1, implied_p1)
 
-                        derived = _derived_set_probabilities(composite_p1)
-                        row["our_min1set_p1"] = round(derived["min1set_p1"] * 100, 1)
-                        row["our_min1set_p2"] = round(derived["min1set_p2"] * 100, 1)
-                        row["our_total_sets_under"] = round(derived["total_sets_under"] * 100, 1)
-                        row["our_total_sets_over"] = round(derived["total_sets_over"] * 100, 1)
-            else:
-                logger.info("Nu am gasit potrivire TennisExplorer pentru: %s vs %s", sb_match.player1, sb_match.player2)
+                derived = _derived_set_probabilities(composite_p1)
+                row["our_min1set_p1"] = round(derived["min1set_p1"] * 100, 1)
+                row["our_min1set_p2"] = round(derived["min1set_p2"] * 100, 1)
+                row["our_total_sets_under"] = round(derived["total_sets_under"] * 100, 1)
+                row["our_total_sets_over"] = round(derived["total_sets_over"] * 100, 1)
+            if scheduled is None:
+                logger.info("Nu e in programul BetExplorer (fara cota medie / suprafata): %s vs %s",
+                            sb_match.player1, sb_match.player2)
 
             rows.append(row)
 
+    if sb_total >= 20 and not schedule:
+        # asa a murit TennisExplorer: zile la rand cu 0 meciuri si nicio eroare
+        print(f"::warning::BetExplorer: 0 meciuri in program, desi Superbet are {sb_total} - verifica sursa")
     return pd.DataFrame(rows)
 
 

@@ -65,15 +65,18 @@ jobs:
         id: date
         run: echo "value=$(TZ='Europe/Bucharest' date +%F)" >> "$GITHUB_OUTPUT"
 
+      # Din 21.12.2026 rezultatele, istoricul si programul vin de pe BetExplorer
+      # + Superbet (TennisExplorer s-a inchis). Istoricul se actualizeaza
+      # intai, ca jucatorii noi sa fie deja cunoscuti la verificarea pick-urilor.
+      - name: Update results history (Elo / outsideri / model 90%)
+        if: env.SKIP_RUN != 'true'
+        working-directory: tennis
+        run: python history.py --days 10
+
       - name: Check pending results from previous days
         if: env.SKIP_RUN != 'true'
         working-directory: tennis
         run: python check_results.py
-
-      - name: Update results history (Elo / outsideri)
-        if: env.SKIP_RUN != 'true'
-        working-directory: tennis
-        run: python history.py --days 10
 
       - name: Run tennis report (toate turneele confirmate)
         if: env.SKIP_RUN != 'true'

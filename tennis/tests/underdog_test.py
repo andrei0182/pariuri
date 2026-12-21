@@ -18,8 +18,6 @@ import check_results  # noqa: E402
 import main  # noqa: E402
 import send_report_email as sre  # noqa: E402
 import underdog  # noqa: E402
-from tenis_scraper import tennisexplorer as te  # noqa: E402
-from tenis_scraper.tennisexplorer import MatchDetailData, PlayerProfile  # noqa: E402
 
 L = main._COLUMN_LABELS
 
@@ -91,12 +89,11 @@ class SelectionTests(unittest.TestCase):
 
 class CheckResultsTests(unittest.TestCase):
     def test_underdog_log_is_settled_and_extra_columns_kept(self):
-        detail = MatchDetailData(
-            player1=PlayerProfile(name="Favora Maria"), player2=PlayerProfile(name="Dogova Ana"),
-            set_scores=[(6, 3), (6, 4)],
-        )
-        # pe pagina, meciul apare in lista recenta a outsiderului, ca infrangere
-        detail.player2_recent = [te.RecentMatch(opponent="Favora-Dogova", score="2:0", won=False)]
+        from tenis_scraper.results import Finished
+
+        finished = Finished(date="", tour_type="wta-single", tournament="", tournament_slug="", surface="",
+                            match_id="be:1", home="Favora M.", away="Dogova A.", status="FIN", winner=1,
+                            sets=[(6, 3), (6, 4)])
         yesterday = (dt.date.today() - dt.timedelta(days=1)).isoformat()
         log = pd.DataFrame([{c: "" for c in underdog.LOG_COLUMNS} | {
             "date": yesterday, "recommended_player": "Ana Dogova", "opponent": "Maria Favora",
@@ -106,10 +103,11 @@ class CheckResultsTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "u.csv"
             log.to_csv(path, index=False)
-            with mock.patch.object(check_results.tennisexplorer, "fetch_and_parse_match", return_value=detail):
+            with mock.patch.object(check_results, "_finished_on", return_value=[finished]), \
+                    mock.patch.object(check_results, "_PLAYERS", check_results.names.PlayerIndex()):
                 check_results.check_log(path, underdog.LOG_COLUMNS)
             out = pd.read_csv(path, dtype=str)
-        # Dogova (player2 pe pagina) a facut 3 + 4 = 7 game-uri > 4.5
+        # Dogova (away) a facut 3 + 4 = 7 game-uri > 4.5
         self.assertEqual((out.iloc[0]["result"], out.iloc[0]["games_result"], out.iloc[0]["rec_games"]),
                          ("lost", "won", "7"))
         self.assertEqual(out.iloc[0]["dog_odds"], "4.8")

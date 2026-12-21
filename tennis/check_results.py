@@ -1,5 +1,11 @@
 """Verifica recomandarile din stats/picks_log.csv care sunt inca "pending"
-si completeaza ce s-a intamplat de fapt, re-interogand TennisExplorer.
+si completeaza ce s-a intamplat de fapt.
+
+DIN 21.12.2026: TennisExplorer s-a inchis (redirect spre flashscore.com), deci
+rezultatele vin din BetExplorer + Superbet (tenis_scraper/results.py): cautam
+meciul dupa numele celor doi jucatori in zilele D-1 .. D+1 fata de data
+pick-ului (sursele sunt pe fusuri orare diferite). Id-ul "be:..." salvat de
+main.py, cand exista, are prioritate. Descrierea de mai jos e cea veche (TE).
 
 Nu exista o pagina de "scor live" pe TennisExplorer pe care s-o folosim
 direct. In schimb, refolosim exact mecanismul deja existent pentru "forma
@@ -29,7 +35,8 @@ import market_value
 import model90
 import player_history
 import underdog
-from tenis_scraper import tennisexplorer
+from tenis_scraper import names, tennisexplorer
+from tenis_scraper import results as sources
 
 LOG_PATH = Path("stats") / "picks_log.csv"
 LOG_COLUMNS = [
@@ -45,8 +52,16 @@ LOG_COLUMNS = [
 # lasam goale ca sa nu re-fetch-uim la nesfarsit pagini pe care nu le putem citi.
 GAMES_BACKFILL_DAYS = 14
 # Un pick inca "pending" dupa atatea zile (walkover, meci anulat, meci negasit
-# pe TennisExplorer) e marcat "void" - altfel ramane blocat si e re-cautat zilnic.
-VOID_AFTER_DAYS = 5
+# in surse) e marcat "void" - altfel ramane blocat si e re-cautat zilnic.
+# 10 (era 5): sa prinda si pick-urile ramase in asteptare cat a fost cazut
+# TennisExplorer (15-21.12.2026); Superbet pastreaza rezultatele ~14 zile.
+VOID_AFTER_DAYS = 10
+# Pick-urile marcate "void" doar pentru ca n-aveam sursa de rezultate (cat a
+# fost cazut TennisExplorer) se redeschid o data: void fara scor, verificat in
+# intervalul de mai jos. Dupa ce sunt reverificate primesc alt checked_at, deci
+# nu se mai redeschid.
+OUTAGE_VOID_CHECKED = ("2026-12-16", "2026-12-21")
+OUTAGE_REOPEN_FROM = "2026-12-06"
 
 
 def normalize_name(name: str) -> str:
@@ -91,6 +106,76 @@ def _te_match_id(row: pd.Series) -> int | None:
         return int(float(te_match_id))
     except ValueError:
         return None
+
+
+_DAY_CACHE: dict[Date, list[sources.Finished]] = {}
+_PLAYERS: names.PlayerIndex | None = None
+
+
+def _players() -> names.PlayerIndex:
+    global _PLAYERS
+    if _PLAYERS is None:
+        import history
+        _PLAYERS = names.PlayerIndex.from_results(history.load_results())
+    return _PLAYERS
+
+
+def _finished_on(day: Date) -> list[sources.Finished]:
+    if day not in _DAY_CACHE:
+        _DAY_CACHE[day] = sources.fetch_day(day, _players())
+    return _DAY_CACHE[day]
+
+
+def _same(full_name: str, short: str) -> bool:
+    """Nume Superbet complet ("Diane Parry") vs nume "Parry D." - cheie exacta
+    daca se poate, altfel nume de familie comun."""
+    if names.key(_players().short_from_full(full_name)) == names.key(short):
+        return True
+    return names.same_player(full_name, short)
+
+
+def find_finished(row: pd.Series, candidates: list[sources.Finished]) -> sources.Finished | None:
+    match_id = str(row.get("te_match_id", "") or "")
+    if match_id.startswith("be:"):
+        hit = next((f for f in candidates if f.match_id == match_id), None)
+        if hit is not None:
+            return hit
+    # recomandatul si adversarul sunt mereu completati; player1/player2 nu in toate testele vechi
+    p1, p2 = row.get("recommended_player", ""), row.get("opponent", "")
+    if not (isinstance(p1, str) and p1 and isinstance(p2, str) and p2):
+        p1, p2 = row.get("player1", ""), row.get("player2", "")
+    if not (isinstance(p1, str) and p1 and isinstance(p2, str) and p2):
+        return None
+    for f in candidates:
+        if (_same(p1, f.home) and _same(p2, f.away)) or (_same(p1, f.away) and _same(p2, f.home)):
+            return f
+    return None
+
+
+def detail_from_finished(f: sources.Finished) -> tennisexplorer.MatchDetailData:
+    """Rezultatul in formatul vechi (MatchDetailData), ca resolve_games sa
+    ramana acelasi. player1 = home."""
+    return tennisexplorer.MatchDetailData(
+        player1=tennisexplorer.PlayerProfile(name=f.home), player2=tennisexplorer.PlayerProfile(name=f.away),
+        set_scores=list(f.sets), retired=f.status != "FIN",
+    )
+
+
+def resolve_finished(row: pd.Series, f: sources.Finished) -> tuple[str, str]:
+    """("won"/"lost"/"void", scor in seturi din perspectiva jucatorului
+    recomandat, ex. "2:1"). Abandon: rezultatul ramane (ca la TennisExplorer,
+    unde abandonul aparea in forma cu castigator); walkover / anulat: void."""
+    if f.status in ("WO", "CAN") or f.winner not in (1, 2):
+        return "void", f.status
+    detail = detail_from_finished(f)
+    side = _recommended_side(row, detail)
+    if side is None:
+        return "pending", ""
+    home_sets = sum(a > b for a, b in f.sets)
+    away_sets = sum(b > a for a, b in f.sets)
+    mine, theirs = (home_sets, away_sets) if side == 1 else (away_sets, home_sets)
+    score = f"{mine}:{theirs}" + (" ret." if f.status == "RET" else "")
+    return ("won" if f.winner == side else "lost"), score
 
 
 def _recommended_side(row: pd.Series, detail: tennisexplorer.MatchDetailData) -> int | None:
@@ -210,6 +295,12 @@ def check_log(path: Path, columns: list[str]) -> None:
 
     today = Date.today()
     today_str = today.isoformat()
+    reopen = (log["result"] == "void") & (log["score"].fillna("") == "") & (log["date"] >= OUTAGE_REOPEN_FROM) \
+        & log["checked_at"].fillna("").between(*OUTAGE_VOID_CHECKED)
+    if reopen.any():
+        log.loc[reopen, "result"] = "pending"
+        log.loc[reopen & (log["games_result"] == "void"), "games_result"] = ""
+        print(f"Redeschid {int(reopen.sum())} pick-uri anulate cat a lipsit sursa de rezultate (TennisExplorer).")
     backfill_from = (today - timedelta(days=GAMES_BACKFILL_DAYS)).isoformat()
     void_before = (today - timedelta(days=VOID_AFTER_DAYS)).isoformat()
     stale = log.index[log["result"].isin(["pending", "no_data"]) & (log["date"] < void_before)
@@ -240,18 +331,19 @@ def check_log(path: Path, columns: list[str]) -> None:
         p1, p2 = row["player1"], row["player2"]
         rec = row["recommended_player"]
 
-        match_id = _te_match_id(row)
-        if match_id is None:
-            if row["result"] == "pending":
-                log.loc[idx, "result"] = "no_data"
-                log.loc[idx, "checked_at"] = today_str
+        try:
+            pick_day = Date.fromisoformat(str(row["date"]))
+        except ValueError:
             continue
-        detail = tennisexplorer.fetch_and_parse_match(match_id)
-        if detail is None:
+        candidates = [f for d in (-1, 0, 1) if (day := pick_day + timedelta(days=d)) < today
+                      for f in _finished_on(day)]
+        finished = find_finished(row, candidates)
+        if finished is None:
             continue
+        detail = detail_from_finished(finished)
 
         if row["result"] == "pending":
-            result, score = resolve_pick(row, detail)
+            result, score = resolve_finished(row, finished)
             if result == "pending":
                 continue
             log.loc[idx, "result"] = result

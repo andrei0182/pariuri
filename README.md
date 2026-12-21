@@ -46,6 +46,29 @@ Content and structure under `tennis/` are unchanged from the original
 workflow that drives it (`.github/workflows/daily-tennis.yml`, updated paths)
 changed.
 
+### Data sources (since 21.12.2026)
+
+TennisExplorer shut down in December 2026: every URL now redirects to
+flashscore.com. From 16.12, the daily runs found "0 matches" without raising an
+error. The tennis pipeline now uses these sources:
+
+| What | Source | Code |
+|---|---|---|
+| Matches and odds offered | Superbet (unchanged) | `tenis_scraper/events.py` |
+| Daily schedule, surface, average market odds | BetExplorer `/tennis/next/` | `tenis_scraper/betexplorer.py` |
+| Results (set scores, retirements) | BetExplorer `/tennis/results/`, plus Superbet's `finished` index for UTR and ITF qualifying | `tenis_scraper/results.py` |
+| Form, H2H, surface record | computed from `data/results.csv.gz` | `tenis_scraper/localdetail.py` |
+| Player identity | name key matched to the old TennisExplorer slugs; new players get `/player/x-...` | `tenis_scraper/names.py` |
+
+Changes from the TennisExplorer era:
+- There is no ranking any more. The composite estimate uses the Elo
+  probability in its place, with the same weight.
+- The surface record covers the last 12 months instead of the current season.
+- The "Superbet vs market" test now compares against BetExplorer's average
+  odds. These can differ slightly from TennisExplorer's average.
+- `backtest.py` still reads TennisExplorer pages, so it only works on the old
+  saved data.
+
 ## Setup
 
 ```bash

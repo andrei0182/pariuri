@@ -1,7 +1,9 @@
 """Superbet vs media pietei - URMARIRE PE HARTIE.
 
-Nu ghicim noi castigatorul. Cota medie de pe TennisExplorer (media mai
-multor case, din programul zilei) e luata drept "pretul corect". Un pariu
+Nu ghicim noi castigatorul. Cota medie a pietei (media mai multor case, din
+programul zilei) e luata drept "pretul corect". Sursa: TennisExplorer pana pe
+14.12.2026, BetExplorer de atunci (TennisExplorer s-a inchis) - mediile pot
+diferi putin, pentru ca cele doua site-uri nu iau aceleasi case. Un pariu
 e interesant doar cand Superbet plateste clar MAI MULT decat media:
     valoare = cota Superbet / cota medie - 1  >=  MIN_VALUE
 Daca media e un estimator bun al sansei reale, pariurile astea au, pe
@@ -96,7 +98,7 @@ def summary_html() -> str:
 
 def email_section_html(picks: pd.DataFrame) -> str:
     head = ("<h3 style='margin-top:24px;'>Superbet vs media pietei (TEST PE HARTIE)</h3>"
-            "<p style='color:#555;'>Nu ghicim castigatorul: luam cota medie a pietei (TennisExplorer, mai multe case) "
+            "<p style='color:#555;'>Nu ghicim castigatorul: luam cota medie a pietei (BetExplorer, mai multe case; pana pe 14.12.2026 TennisExplorer) "
             f"ca pret corect si aratam doar unde Superbet plateste cu &ge; {MIN_VALUE:.0%} mai mult, "
             f"la cota {MIN_ODDS:.2f}&ndash;{MAX_ODDS:.2f}.</p>")
     if picks.empty:

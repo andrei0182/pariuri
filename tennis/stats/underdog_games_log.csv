@@ -2249,14 +2249,14 @@ date,tournament,player1,player2,recommended_player,opponent,dog_odds,level,games
 2026-12-16,,Ana Sofia Sanchez,Mariya Zharkikh,Mariya Zharkikh,Ana Sofia Sanchez,19.0,ITF,2.5,1.32,0.742,0.758,-0.021,8,0.75,False,3404434.0,lost,0:2,2026-12-22,2-6 3-6,5,won
 2026-12-16,,Ana Sofia Sanchez,Mariya Zharkikh,Mariya Zharkikh,Ana Sofia Sanchez,19.0,ITF,3.5,1.67,0.605,0.599,0.01,8,0.75,False,3404434.0,lost,0:2,2026-12-22,2-6 3-6,5,won
 2026-12-16,,Ana Sofia Sanchez,Mariya Zharkikh,Mariya Zharkikh,Ana Sofia Sanchez,19.0,ITF,4.5,2.2,0.469,0.455,0.032,8,0.75,False,3404434.0,lost,0:2,2026-12-22,2-6 3-6,5,won
-2026-12-16,,Antonella Azambuja Werner,Ana Candiotto,Antonella Azambuja Werner,Ana Candiotto,6.5,ITF,4.5,1.43,0.652,0.699,-0.067,0,,False,,no_data,,2026-12-17,,,
-2026-12-16,,Antonella Azambuja Werner,Ana Candiotto,Antonella Azambuja Werner,Ana Candiotto,6.5,ITF,5.5,1.71,0.535,0.585,-0.085,0,,False,,no_data,,2026-12-17,,,
+2026-12-16,,Antonella Azambuja Werner,Ana Candiotto,Antonella Azambuja Werner,Ana Candiotto,6.5,ITF,4.5,1.43,0.652,0.699,-0.067,0,,False,,void,,2026-12-27,,,void
+2026-12-16,,Antonella Azambuja Werner,Ana Candiotto,Antonella Azambuja Werner,Ana Candiotto,6.5,ITF,5.5,1.71,0.535,0.585,-0.085,0,,False,,void,,2026-12-27,,,void
 2026-12-16,,Gabriela Guapindaia Soares,Camila Zouein Yanez,Gabriela Guapindaia Soares,Camila Zouein Yanez,6.3,ITF,4.5,1.42,0.652,0.704,-0.074,4,0.25,False,3404830.0,won,2:1,2026-12-22,3-6 6-3 7-6,16,won
 2026-12-16,,Gabriela Guapindaia Soares,Camila Zouein Yanez,Gabriela Guapindaia Soares,Camila Zouein Yanez,6.3,ITF,5.5,1.7,0.535,0.588,-0.09,4,0.25,False,3404830.0,won,2:1,2026-12-22,3-6 6-3 7-6,16,won
 2026-12-16,,Filip Poklemba,Platon Tsarenko,Filip Poklemba,Platon Tsarenko,20.0,ITF,2.5,1.37,0.742,0.73,0.016,9,0.889,False,3404748.0,lost,0:2,2026-12-22,4-6 4-6,8,won
 2026-12-16,,Filip Poklemba,Platon Tsarenko,Filip Poklemba,Platon Tsarenko,20.0,ITF,3.5,1.78,0.605,0.562,0.076,9,0.889,False,3404748.0,lost,0:2,2026-12-22,4-6 4-6,8,won
 2026-12-16,,Filip Poklemba,Platon Tsarenko,Filip Poklemba,Platon Tsarenko,20.0,ITF,4.5,2.4,0.469,0.417,0.126,9,0.889,False,3404748.0,lost,0:2,2026-12-22,4-6 4-6,8,won
-2026-12-16,,Lucie Petruzelova,Barbora Matouskova,Barbora Matouskova,Lucie Petruzelova,5.7,ITF,5.5,1.6,0.535,0.625,-0.144,5,1.0,False,3404650.0,pending,,,,,
+2026-12-16,,Lucie Petruzelova,Barbora Matouskova,Barbora Matouskova,Lucie Petruzelova,5.7,ITF,5.5,1.6,0.535,0.625,-0.144,5,1.0,False,3404650.0,void,,2026-12-27,,,void
 2026-12-17,,Pedro Boscardin Dias,Gabriel Schenekenberg,Gabriel Schenekenberg,Pedro Boscardin Dias,8.3,Challenger/125,4.5,1.37,0.549,0.73,-0.248,0,,False,,no_data,,2026-12-18,,,
 2026-12-17,,Pedro Boscardin Dias,Gabriel Schenekenberg,Gabriel Schenekenberg,Pedro Boscardin Dias,8.3,Challenger/125,5.5,1.62,0.433,0.617,-0.299,0,,False,,no_data,,2026-12-18,,,
 2026-12-17,,Gonzalo Villanueva,Santiago De La Fuente,Santiago De La Fuente,Gonzalo Villanueva,4.3,Challenger/125,5.5,1.33,0.698,0.752,-0.072,0,,False,,no_data,,2026-12-18,,,

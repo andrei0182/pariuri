@@ -28,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Skip if already sent today (avoids duplicates when both cron entries land in-window)
         if: github.event_name != 'workflow_dispatch'
@@ -51,7 +51,7 @@ jobs:
 
       - name: Set up Python
         if: env.SKIP_RUN != 'true'
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -92,7 +92,7 @@ jobs:
 
       - name: Upload BetExplorer failure debug files
         if: failure() && env.SKIP_RUN != 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: betexplorer-failure-debug
           path: |

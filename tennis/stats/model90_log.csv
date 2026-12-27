@@ -1006,7 +1006,7 @@ date,tournament,tour,player1,player2,market,recommended_player,opponent,probabil
 2026-12-15,,challenger,Vladyslav Orlov,Fermin Tenti,castiga meciul,Vladyslav Orlov,Fermin Tenti,0.807,0.805,1.14,over,8.5,,3402420.0,won,2:0,2026-12-16,6-1 6-0,12,won
 2026-12-16,,challenger,Bruno Malacarne,Eduardo Ribeiro,castiga meciul,Eduardo Ribeiro,Bruno Malacarne,0.949,0.815,1.002,over,8.5,,3404566.0,won,2:0,2026-12-22,6-0 6-3,12,won
 2026-12-16,,utr-f,Aleksandra Djokic,Helena Muzinic,castiga meciul,Aleksandra Djokic,Helena Muzinic,0.948,0.815,1.19,over,8.5,,3404632.0,lost,1:2,2026-12-22,3-6 6-2 0-1,9,won
-2026-12-16,,itf-m,Florent Limani,Romeo Spinolo,castiga meciul,Romeo Spinolo,Florent Limani,0.946,0.815,1.04,over,8.5,,3404148.0,pending,,,,,
+2026-12-16,,itf-m,Florent Limani,Romeo Spinolo,castiga meciul,Romeo Spinolo,Florent Limani,0.946,0.815,1.04,over,8.5,,3404148.0,void,,2026-12-27,,,void
 2026-12-16,,itf-m,John Echeverria,Zangar Nurlanuly,castiga meciul,John Echeverria,Zangar Nurlanuly,0.943,0.815,1.06,over,8.5,,3403908.0,lost,1:1 ret.,2026-12-22,7-6 4-6,11,void
 2026-12-16,,utr-f,Nina Zabrdac,Maria Mikhailova,castiga meciul,Maria Mikhailova,Nina Zabrdac,0.928,0.815,1.009,over,8.5,,3404626.0,won,2:0,2026-12-22,6-1 6-3,12,won
 2026-12-16,,itf-m,Charlie Bazil,Ammar Elamin,castiga meciul,Ammar Elamin,Charlie Bazil,0.921,0.815,1.14,over,8.5,,3404690.0,won,2:0,2026-12-22,6-1 6-2,12,won
@@ -1021,7 +1021,7 @@ date,tournament,tour,player1,player2,market,recommended_player,opponent,probabil
 2026-12-16,,itf-m,Romain Gales,Oleksandr Ovcharenko,castiga meciul,Oleksandr Ovcharenko,Romain Gales,0.871,0.815,1.15,over,8.5,,3404696.0,won,2:1,2026-12-22,6-2 2-6 7-6,15,won
 2026-12-16,,itf-m,Pavel Lagutin,Gabriele Brancatelli,castiga meciul,Pavel Lagutin,Gabriele Brancatelli,0.87,0.815,1.01,over,8.5,,3404688.0,won,2:0,2026-12-22,6-4 6-2,12,won
 2026-12-16,,itf-f,Victoria Rodriguez,Michela Castro Zunino,castiga meciul,Victoria Rodriguez,Michela Castro Zunino,0.863,0.815,1.007,over,8.5,,3404446.0,won,2:1,2026-12-22,4-6 6-0 6-2,16,won
-2026-12-16,,utr-f,Ingrid Vojcinakova,Diana Marcinkevica,castiga meciul,Diana Marcinkevica,Ingrid Vojcinakova,0.858,0.815,1.17,over,8.5,,3404648.0,pending,,,,,
+2026-12-16,,utr-f,Ingrid Vojcinakova,Diana Marcinkevica,castiga meciul,Diana Marcinkevica,Ingrid Vojcinakova,0.858,0.815,1.17,over,8.5,,3404648.0,void,,2026-12-27,,,void
 2026-12-16,,challenger,Thiago Cigarran,Tsz Fu Wong,castiga meciul,Thiago Cigarran,Tsz Fu Wong,0.857,0.815,1.02,over,8.5,,3404564.0,won,2:1,2026-12-22,6-1 5-7 6-2,17,won
 2026-12-16,,itf-f,Mariana Soares,Valentina Mediorreal Arias,castiga meciul,Valentina Mediorreal Arias,Mariana Soares,0.851,0.815,1.002,over,8.5,,3404000.0,won,2:0,2026-12-22,6-4 6-1,12,won
 2026-12-16,,itf-m,Filip Cristian Jianu,Cagan Efe Tufekci,castiga meciul,Filip Cristian Jianu,Cagan Efe Tufekci,0.849,0.815,1.006,over,8.5,,3403866.0,won,2:0,2026-12-22,6-2 6-4,12,won

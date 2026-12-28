@@ -81,6 +81,22 @@ class StaleVoidTests(unittest.TestCase):
                         underdog.LOG_COLUMNS)
         self.assertEqual((out.iloc[0]["result"], out.iloc[0]["games_result"]), ("void", "void"))
 
+    def test_recent_no_data_rows_are_rechecked(self):
+        recent = (dt.date.today() - dt.timedelta(days=2)).isoformat()
+        base = {c: "" for c in underdog.LOG_COLUMNS}
+        out = self._run([base | {"date": recent, "recommended_player": "X Y", "result": "no_data"}],
+                        underdog.LOG_COLUMNS)
+        self.assertEqual(out.iloc[0]["result"], "pending")
+
+    def test_voided_no_data_outage_rows_are_reopened(self):
+        base = {c: "" for c in underdog.LOG_COLUMNS}
+        void = {"recommended_player": "X Y", "result": "void", "games_result": "void", "checked_at": "2026-12-28"}
+        out = self._run([
+            base | void | {"date": "2026-12-17"},
+            base | void | {"date": "2026-12-17", "score": "WO"},
+        ], underdog.LOG_COLUMNS)
+        self.assertEqual(list(out["result"]), ["pending", "void"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -62,6 +62,11 @@ VOID_AFTER_DAYS = 10
 # nu se mai redeschid.
 OUTAGE_VOID_CHECKED = ("2026-12-16", "2026-12-21")
 OUTAGE_REOPEN_FROM = "2026-12-06"
+# La fel pentru pick-urile underdog din 17-20.12.2026: vechiul cod le-a lasat
+# "no_data", iar acestea nu erau reverificate niciodata, doar anulate dupa
+# VOID_AFTER_DAYS. (interval date pick, interval checked_at al anularii)
+NO_DATA_PICK_DATES = ("2026-12-17", "2026-12-20")
+NO_DATA_VOID_CHECKED = ("2026-12-28", "2026-12-31")
 
 
 def normalize_name(name: str) -> str:
@@ -297,6 +302,9 @@ def check_log(path: Path, columns: list[str]) -> None:
     today_str = today.isoformat()
     reopen = (log["result"] == "void") & (log["score"].fillna("") == "") & (log["date"] >= OUTAGE_REOPEN_FROM) \
         & log["checked_at"].fillna("").between(*OUTAGE_VOID_CHECKED)
+    reopen_no_data = (log["result"] == "void") & (log["score"].fillna("") == "") \
+        & log["date"].between(*NO_DATA_PICK_DATES) & log["checked_at"].fillna("").between(*NO_DATA_VOID_CHECKED)
+    reopen |= reopen_no_data
     if reopen.any():
         log.loc[reopen, "result"] = "pending"
         log.loc[reopen & (log["games_result"] == "void"), "games_result"] = ""
@@ -304,7 +312,8 @@ def check_log(path: Path, columns: list[str]) -> None:
     backfill_from = (today - timedelta(days=GAMES_BACKFILL_DAYS)).isoformat()
     void_before = (today - timedelta(days=VOID_AFTER_DAYS)).isoformat()
     stale = log.index[log["result"].isin(["pending", "no_data"]) & (log["date"] < void_before)
-                      & (log["games_result"].isna() | (log["games_result"] == ""))]
+                      & (log["games_result"].isna() | (log["games_result"] == ""))
+                      & ~reopen_no_data]  # redeschise acum: intai le verificam o data
     for idx in stale:
         log.loc[idx, "result"] = "void"
         log.loc[idx, "games_result"] = "void"
@@ -313,6 +322,8 @@ def check_log(path: Path, columns: list[str]) -> None:
               f"fara rezultat dupa {VOID_AFTER_DAYS} zile -> void")
     if len(stale):
         save_log(log, path)
+    # "no_data" inca in termen = netestat cu sursele noi, deci se verifica normal.
+    log.loc[log["result"] == "no_data", "result"] = "pending"
     games_missing = log["games_result"].isna() | (log["games_result"] == "")
 
     is_pending = (log["result"] == "pending") & (log["date"] < today_str)

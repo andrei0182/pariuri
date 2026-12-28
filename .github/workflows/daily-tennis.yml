@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Skip if already sent today (evita duplicate cand ambele intrari cron ajung sa porneasca)
         if: github.event_name != 'workflow_dispatch'
@@ -52,7 +52,7 @@ jobs:
 
       - name: Set up Python
         if: env.SKIP_RUN != 'true'
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -90,7 +90,7 @@ jobs:
 
       - name: Upload report as workflow artifact
         if: env.SKIP_RUN != 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: tenis-report-${{ steps.date.outputs.value }}
           path: tennis/output/tenis.xlsx

@@ -40,7 +40,7 @@ def _iso_utc(d: dt.date) -> str:
 
 
 def fetch_events(
-    tournament_ids: list[int],
+    tournament_ids: list[int] | None,
     date: dt.date,
     index: str = "active-prematch",
     timeout: float = 15.0,
@@ -49,14 +49,15 @@ def fetch_events(
     (2026-09-15) via curl, folosind tournament_id=81067 (WTA Guadalajara) —
     răspunsul include fixture.sport_id=2 și un market "Final" cu odds
     "1"/"2" (fără egalitate). Vezi parse_event() pentru conversia unui
-    event în TennisMatch."""
+    event în TennisMatch. tournament_ids=None = toate turneele de tenis."""
     params = {
         "startDate": _iso_utc(date),
         "endDate": _iso_utc(date + dt.timedelta(days=1)),
         "index": index,
         "sports": TENNIS_SPORT_ID,
-        "tournaments": ",".join(str(t) for t in tournament_ids),
     }
+    if tournament_ids is not None:
+        params["tournaments"] = ",".join(str(t) for t in tournament_ids)
     try:
         resp = _session.get(EVENTS_URL, params=params, timeout=timeout)
         resp.raise_for_status()
@@ -138,6 +139,36 @@ def fetch_events_for_all_tournaments(
                 logger.exception("fetch_events_for_all_tournaments: failed for tournament_id=%s", tid)
 
     return all_events
+
+
+# fixture.category_id -> tur. CONFIRMAT 2027-01-02 pe evenimente reale ale caror
+# turnee sunt in mapping. Challenger / WTA 125 nu aveau meciuri atunci, deci
+# id-urile lor lipsesc (apar in avertismentul din fetch_unmapped_events).
+CATEGORY_TOURS = {3: "atp", 2: "wta", 23: "itf-m", 37: "itf-f", 1878: "utr-m", 1877: "utr-f"}
+# United Cup - exclusa intentionat (competitie pe echipe, vezi main.py)
+IGNORED_CATEGORIES = {1530}
+
+
+def fetch_unmapped_events(date: dt.date, known_ids: set[int]) -> dict[str, list[dict]]:
+    """Evenimentele zilei din turnee care NU sunt in known_ids, grupate pe tur
+    dupa category_id. Mapping-ul static Superbet ramane in urma cu turneele
+    noi: pe 2027-01-02 calificarile ATP Brisbane (106122) si WTA (106118)
+    lipseau din el, iar raportul iesea cu 0 meciuri ATP, fara nicio eroare."""
+    by_tour: dict[str, list[dict]] = {}
+    unknown: dict[int | None, str] = {}
+    for event in fetch_events(None, date):
+        fixture = event.get("fixture", {})
+        if fixture.get("tournament_id") in known_ids:
+            continue
+        category = fixture.get("category_id")
+        tour = CATEGORY_TOURS.get(category)
+        if tour:
+            by_tour.setdefault(tour, []).append(event)
+        elif category not in IGNORED_CATEGORIES:
+            unknown.setdefault(category, fixture.get("event_name", ""))
+    if unknown:
+        logger.warning("Categorii Superbet necunoscute, meciuri ignorate (category_id: exemplu): %s", unknown)
+    return by_tour
 
 
 # ============================================================

@@ -515,14 +515,18 @@ def build_report(
     logger.info("BetExplorer: %d meciuri de simplu in program (ziua + ziua urmatoare)", len(schedule))
     local, players, book = _load_history()
     sb_total = 0
+    unmapped = events.fetch_unmapped_events(date, set(tournaments.all_tennis_tournament_ids(tours=tours)))
 
     for tour in tours:
         tour_ids = tournaments.all_tennis_tournament_ids(tours=(tour,))
         logger.info("Tur %s: %d turnee gasite in mapping-ul Superbet", tour, len(tour_ids))
-        if not tour_ids:
+        extra_events = unmapped.get(tour, [])
+        if not tour_ids and not extra_events:
             continue
 
-        raw_events = events.fetch_events_for_all_tournaments(tour_ids, date)
+        raw_events = events.fetch_events_for_all_tournaments(tour_ids, date) + extra_events
+        if extra_events:
+            logger.info("Tur %s: %d evenimente din turnee care lipsesc din mapping", tour, len(extra_events))
         sb_matches = [events.parse_event(e, tour=tour) for e in raw_events]
         # exclude dublu / meciuri fara cote (cel mai probabil deja jucate/anulate)
         sb_matches = [m for m in sb_matches if m.odds_winner.player1 and m.odds_winner.player2]

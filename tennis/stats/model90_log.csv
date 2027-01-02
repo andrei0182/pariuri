@@ -1033,13 +1033,13 @@ date,tournament,tour,player1,player2,market,recommended_player,opponent,probabil
 2026-12-16,,itf-f,Ustiniya Lekomtseva,Ilay Yoruk,castiga meciul,Ilay Yoruk,Ustiniya Lekomtseva,0.818,0.815,1.07,over,8.5,,3403976.0,lost,0:2,2026-12-22,3-6 3-6,6,lost
 2026-12-22,,itf-f,Yiru Chen,Ekaterina Dotsenko,castiga meciul,Ekaterina Dotsenko,Yiru Chen,0.948,0.845,1.08,over,8.5,,,lost,0:2,2026-12-24,4-6 2-6,6,lost
 2026-12-22,,itf-m,Ali Yazdani,Nikola Jovic,castiga meciul,Ali Yazdani,Nikola Jovic,0.918,0.845,1.18,over,8.5,,,won,2:0,2026-12-24,6-2 6-2,12,won
-2026-12-22,,itf-f,Sarah Boussaffir,Yoana Moneva,castiga meciul,Sarah Boussaffir,Yoana Moneva,0.912,0.845,1.0,over,8.5,,,pending,,,,,
+2026-12-22,,itf-f,Sarah Boussaffir,Yoana Moneva,castiga meciul,Sarah Boussaffir,Yoana Moneva,0.912,0.845,1.0,over,8.5,,,void,,2027-01-02,,,void
 2026-12-22,,itf-f,Ksenia Krupenina,Duru Soke,castiga meciul,Duru Soke,Ksenia Krupenina,0.898,0.845,1.007,over,8.5,,,won,2:0,2026-12-24,6-3 6-0,12,won
 2026-12-22,,itf-f,Vaidehi Chaudhari,Hiroko Kuwata,castiga meciul,Vaidehi Chaudhari,Hiroko Kuwata,0.896,0.845,1.38,over,8.5,,be:UoSnTc86,won,2:1,2026-12-24,7-5 1-6 6-2,14,won
-2026-12-22,,itf-f,Jaimee Collinson,Tian Jialin,castiga meciul,Tian Jialin,Jaimee Collinson,0.89,0.845,1.003,over,8.5,,,pending,,,,,
+2026-12-22,,itf-f,Jaimee Collinson,Tian Jialin,castiga meciul,Tian Jialin,Jaimee Collinson,0.89,0.845,1.003,over,8.5,,,void,,2027-01-02,,,void
 2026-12-22,,utr-f,Eliz Maloney,Tegan Bush,castiga meciul,Eliz Maloney,Tegan Bush,0.885,0.845,1.39,over,8.5,,,won,2:1,2026-12-23,6-7 7-5 6-3,19,won
 2026-12-22,,utr-m,Freddy Blaydes,Naoto Tomizawa,castiga meciul,Naoto Tomizawa,Freddy Blaydes,0.863,0.845,1.28,over,8.5,,,lost,1:2,2026-12-23,1-6 6-3 3-6,10,won
-2026-12-22,,itf-f,Min Young Choi,Stella Horacek,castiga meciul,Stella Horacek,Min Young Choi,0.848,0.845,1.4,over,8.5,,,pending,,,,,
+2026-12-22,,itf-f,Min Young Choi,Stella Horacek,castiga meciul,Stella Horacek,Min Young Choi,0.848,0.845,1.4,over,8.5,,,void,,2027-01-02,,,void
 2026-12-23,,itf-m,Miroslav Morozov,Arda Azkara,castiga meciul,Arda Azkara,Miroslav Morozov,0.941,0.845,1.02,over,8.5,,be:dOhKhQSj,won,2:0,2026-12-24,6-2 6-4,12,won
 2026-12-23,,itf-f,Yiru Chen,Ekaterina Dotsenko,castiga meciul,Ekaterina Dotsenko,Yiru Chen,0.939,0.845,1.03,over,8.5,,be:INKY5xDi,lost,0:2,2026-12-24,4-6 2-6,6,lost
 2026-12-23,,itf-f,Selima Bendhia,Sophia Biolay,castiga meciul,Sophia Biolay,Selima Bendhia,0.929,0.845,1.002,over,8.5,,be:ricvi9nI,won,2:0,2026-12-25,6-0 6-0,12,won
@@ -1059,5 +1059,5 @@ date,tournament,tour,player1,player2,market,recommended_player,opponent,probabil
 2026-12-30,,itf-f,Hiroko Kuwata,Shihomi Li Xuan Leong,castiga meciul,Shihomi Li Xuan Leong,Hiroko Kuwata,0.924,0.885,1.37,over,8.5,,be:xA2CZl8U,won,2:0,2026-12-31,6-4 6-1,12,won
 2026-12-30,,itf-f,Yoana Moneva,Margot Phanthala,castiga meciul,Margot Phanthala,Yoana Moneva,0.924,0.885,1.0,over,8.5,,be:OrvxN72F,won,2:0,2026-12-31,7-6 6-0,13,won
 2026-12-30,,itf-f,Astrid Cirotte,Gloria Levinsky,castiga meciul,Astrid Cirotte,Gloria Levinsky,0.901,0.885,1.02,over,8.5,,be:p66fWTPM,won,2:0 ret.,2026-12-31,6-1 4-2,10,void
-2026-12-31,,utr-m,Dimitri Bagaric,Jeremy Beale,castiga meciul,Jeremy Beale,Dimitri Bagaric,0.929,0.9,1.008,over,8.5,,,pending,,,,,
-2027-01-01,,utr-f,Mua Shigeta,Mana Kawamura,castiga meciul,Mana Kawamura,Mua Shigeta,0.909,0.9,1.08,over,8.5,,,pending,,,,,
+2026-12-31,,utr-m,Dimitri Bagaric,Jeremy Beale,castiga meciul,Jeremy Beale,Dimitri Bagaric,0.929,0.9,1.008,over,8.5,,,won,2:0,2027-01-02,7-5 6-2,13,won
+2027-01-01,,utr-f,Mua Shigeta,Mana Kawamura,castiga meciul,Mana Kawamura,Mua Shigeta,0.909,0.9,1.08,over,8.5,,,won,2:0,2027-01-02,7-6 7-5,14,won
